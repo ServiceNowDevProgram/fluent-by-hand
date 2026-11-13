@@ -77,6 +77,10 @@ declare global {
                         table: 'sys_security_acl'
                         id: '960d2fe0e214499b8cb067d549d46ba8'
                     }
+                    min_height_warning: {
+                        table: 'sys_script_client'
+                        id: 'c0fc0ac37daa43d3a02e4d6d2639cade'
+                    }
                     module_closures: {
                         table: 'sys_app_module'
                         id: '31aa6a1d7f564d078743b6eb71cbe6d1'
@@ -136,6 +140,10 @@ declare global {
                     ride_closed_event: {
                         table: 'sysevent_register'
                         id: 'de105538e8f64b9fb72fd796e275759f'
+                    }
+                    ride_closed_reminder: {
+                        table: 'sys_script_client'
+                        id: '848154270b4145c59783c2085667f20c'
                     }
                     ride_drop_tower: {
                         table: 'x_679488_rideops_ride'

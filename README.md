@@ -4,7 +4,7 @@ The companion repo for **Fluent by Hand**, a video series from the ServiceNow De
 
 Every episode adds one piece to **Ride Ops**, a made-up app we build together for an imaginary theme park (rides, daily inspections, closures, and live wait times), and ends with a **Your Turn** challenge. This repo holds the answer to each one.
 
-> You are looking at `ep-6-30`: Ride Ops at the end of episode 6-30. Start with [`your-turn/6-30.md`](your-turn/6-30.md).
+> You are looking at `ep-7-31`: Ride Ops at the end of episode 7-31. Start with [`your-turn/7-31.md`](your-turn/7-31.md).
 
 ## How the repo is laid out
 
@@ -139,7 +139,7 @@ Two things to know before you install a tag on your own instance:
 
 | Episode | Title | Tag | Guide |
 |---|---|---|---|
-| 7-31 | Client scripts | `ep-7-31` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-7-31/your-turn/7-31.md) |
+| 7-31 | Client scripts | `ep-7-31` | [your-turn/7-31.md](your-turn/7-31.md) |
 | 7-32 | UI policies | `ep-7-32` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-7-32/your-turn/7-32.md) |
 | 7-33 | UI actions | `ep-7-33` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-7-33/your-turn/7-33.md) |
 | 7-34 | UI pages: the basics | `ep-7-34` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-7-34/your-turn/7-34.md) |
