@@ -4,7 +4,7 @@ The companion repo for **Fluent by Hand**, a video series from the ServiceNow De
 
 Every episode adds one piece to **Ride Ops**, a made-up app we build together for an imaginary theme park (rides, daily inspections, closures, and live wait times), and ends with a **Your Turn** challenge. This repo holds the answer to each one.
 
-> You are looking at `ep-1-2`: Ride Ops at the end of episode 1-2. Start with [`your-turn/1-2.md`](your-turn/1-2.md).
+> You are looking at `ep-1-3`: Ride Ops at the end of episode 1-3. Start with [`your-turn/1-3.md`](your-turn/1-3.md).
 
 ## How the repo is laid out
 
@@ -81,7 +81,7 @@ Two things to know before you install a tag on your own instance:
 | Episode | Title | Tag | Guide |
 |---|---|---|---|
 | 1-2 | [What is ServiceNow Fluent? Metadata as code](https://www.youtube.com/watch?v=Xbc1-_Qoo4g) | `ep-1-2` | [your-turn/1-2.md](your-turn/1-2.md) |
-| 1-3 | [What happens when you build: `.now.ts` → XML → instance](https://www.youtube.com/watch?v=7YeGnECM6PA) | `ep-1-3` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-1-3/your-turn/1-3.md) |
+| 1-3 | [What happens when you build: `.now.ts` → XML → instance](https://www.youtube.com/watch?v=7YeGnECM6PA) | `ep-1-3` | [your-turn/1-3.md](your-turn/1-3.md) |
 | 1-4 | [Fluent vs Studio vs update sets: what's the source of truth?](https://www.youtube.com/watch?v=uV3T0rxpWiM) | `ep-1-4` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-1-4/your-turn/1-4.md) |
 | 1-5 | [Anatomy of your first `.now.ts` file](https://www.youtube.com/watch?v=5hx7HR8r-a4) | `ep-1-5` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-1-5/your-turn/1-5.md) |
 
