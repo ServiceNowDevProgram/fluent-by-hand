@@ -1,0 +1,10 @@
+<div class="panel panel-default">
+  <div class="panel-heading">Rides near me</div>
+  <div class="list-group">
+    <div class="list-group-item" ng-repeat="ride in c.data.rides">
+      {{ride.name}}
+      <span class="badge">{{ride.wait}} min</span>
+    </div>
+    <div class="list-group-item" ng-if="!c.data.rides.length">No open rides in this zone.</div>
+  </div>
+</div>

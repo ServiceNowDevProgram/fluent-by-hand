@@ -105,6 +105,22 @@ declare global {
                         table: 'sys_app_module'
                         id: 'fe539ff7d5354636a6adee1891ebe821'
                     }
+                    near_me_c: {
+                        table: 'sp_container'
+                        id: '022fb6d8f7d643098e33e8e18e507043'
+                    }
+                    near_me_col: {
+                        table: 'sp_column'
+                        id: '69a5bc809acf4955962944ea8c610fb3'
+                    }
+                    near_me_i: {
+                        table: 'sp_instance'
+                        id: '3ea9051c89b64485848cebb02b1354fa'
+                    }
+                    near_me_r: {
+                        table: 'sp_row'
+                        id: 'ddffe2a8899347bba63b9d46712433e3'
+                    }
                     on_inspection_failed: {
                         table: 'sysevent_script_action'
                         id: 'defe9ebd638a422292a55df15ba65f54'
@@ -112,6 +128,10 @@ declare global {
                     on_ride_closed: {
                         table: 'sysevent_script_action'
                         id: 'ad4a1a69c52b49cdb2cb84e4def56ba1'
+                    }
+                    open_rides_widget: {
+                        table: 'sp_widget'
+                        id: 'e4729cf3ae1b4940ac621fe1f7f47efc'
                     }
                     package_json: {
                         table: 'sys_module'
@@ -196,6 +216,26 @@ declare global {
                     ride_write: {
                         table: 'sys_security_acl'
                         id: 'dd4bd3e17e4743d9ac026e8fc22fd6ef'
+                    }
+                    rides_c: {
+                        table: 'sp_container'
+                        id: '2e15f8a0b94842c28effb9f8889e69b2'
+                    }
+                    rides_col: {
+                        table: 'sp_column'
+                        id: 'ab4c7d80bc1840f1b5faedbb168180f7'
+                    }
+                    rides_i: {
+                        table: 'sp_instance'
+                        id: '34e577b3f023484d976228cb22de21d4'
+                    }
+                    rides_near_me_widget: {
+                        table: 'sp_widget'
+                        id: 'e32e1ec345f4447c906d9e9cee1f5a04'
+                    }
+                    rides_r: {
+                        table: 'sp_row'
+                        id: 'd4e90177315f4c4f988660e0c466f3e4'
                     }
                     'src_server_inspection-events_ts': {
                         table: 'sys_module'
@@ -1038,6 +1078,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'sp_page'
+                        id: '8a97d71898914fd2b43a4ecef0dae0b6'
+                        key: {
+                            id: 'x_679488_rideops_rides'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: '8aa51dfea0734d689e1613adfe54ad63'
                         key: {
@@ -1463,6 +1510,13 @@ declare global {
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'opened_on'
+                        }
+                    },
+                    {
+                        table: 'sp_page'
+                        id: 'c2a699d98ede412f89bf8f8bddc60f30'
+                        key: {
+                            id: 'x_679488_rideops_rides_near_me'
                         }
                     },
                     {
