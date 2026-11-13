@@ -442,6 +442,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy'
+                        id: '263aafaf5a31479091654b18004bda8b'
+                        key: {
+                            table: 'x_679488_rideops_ride'
+                            short_description: 'Lock wait time when closed'
+                        }
+                    },
+                    {
                         table: 'sys_security_acl_role'
                         id: '276170929257465189a3c53b30ce0b3b'
                         key: {
@@ -940,6 +948,20 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy_action'
+                        id: '815fd5a36295428bb14278729e7cd5c1'
+                        key: {
+                            ui_policy: {
+                                id: 'cd4895f2fbbd4b96947b568d739197fb'
+                                key: {
+                                    table: 'x_679488_rideops_ride_inspection'
+                                    short_description: 'Require failure reason on failed inspection'
+                                }
+                            }
+                            field: 'failure_reason'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '85ab7e5e86014887b6b2157829dc5ad9'
                         key: {
@@ -993,6 +1015,20 @@ declare global {
                             }
                             element: 'number'
                             position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy_action'
+                        id: '8daec17b29ca44558bf9fd02ef6df517'
+                        key: {
+                            ui_policy: {
+                                id: '263aafaf5a31479091654b18004bda8b'
+                                key: {
+                                    table: 'x_679488_rideops_ride'
+                                    short_description: 'Lock wait time when closed'
+                                }
+                            }
+                            field: 'wait_time'
                         }
                     },
                     {
@@ -1390,6 +1426,14 @@ declare global {
                             name: 'x_679488_rideops_ride_inspection'
                             element: 'result'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy'
+                        id: 'cd4895f2fbbd4b96947b568d739197fb'
+                        key: {
+                            table: 'x_679488_rideops_ride_inspection'
+                            short_description: 'Require failure reason on failed inspection'
                         }
                     },
                     {
