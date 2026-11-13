@@ -4,7 +4,7 @@ The companion repo for **Fluent by Hand**, a video series from the ServiceNow De
 
 Every episode adds one piece to **Ride Ops**, a made-up app we build together for an imaginary theme park (rides, daily inspections, closures, and live wait times), and ends with a **Your Turn** challenge. This repo holds the answer to each one.
 
-> You are looking at `ep-2-8`: Ride Ops at the end of episode 2-8. Start with [`your-turn/2-8.md`](your-turn/2-8.md).
+> You are looking at `ep-2-9`: Ride Ops at the end of episode 2-9. Start with [`your-turn/2-9.md`](your-turn/2-9.md).
 
 ## How the repo is laid out
 
@@ -92,7 +92,7 @@ Two things to know before you install a tag on your own instance:
 | 2-6 | Install Node, the SDK, and the Fluent VS Code extension | `ep-2-6` | [your-turn/2-6.md](your-turn/2-6.md) |
 | 2-7 | `now-sdk auth`: basic vs OAuth, aliases, MFA | `ep-2-7` | [your-turn/2-7.md](your-turn/2-7.md) |
 | 2-8 | `now-sdk init` and the project structure | `ep-2-8` | [your-turn/2-8.md](your-turn/2-8.md) |
-| 2-9 | The build/install loop (`build`, `install`, `clean`, `pack`) | `ep-2-9` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-2-9/your-turn/2-9.md) |
+| 2-9 | The build/install loop (`build`, `install`, `clean`, `pack`) | `ep-2-9` | [your-turn/2-9.md](your-turn/2-9.md) |
 | 2-10 | Using the companion repo: tags, `git diff`, and the rescope script | `ep-2-10` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-2-10/your-turn/2-10.md) |
 
 ### Group 3: Fluent Fundamentals
