@@ -1,5 +1,4 @@
 (function executeRule(current, previous) {
     current.short_description =
-        'Daily inspection: ' +
-        current.ride.getDisplayValue();
+        new InspectionUtils().titleFor(current);
 })(current, previous);

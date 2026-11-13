@@ -33,6 +33,10 @@ declare global {
                         table: 'sys_script'
                         id: '2dfa50e2d4e24cb5b911bb45902963c1'
                     }
+                    inspection_utils: {
+                        table: 'sys_script_include'
+                        id: '65fd7f633a2b4b6b8f4c3c331d8eb8e6'
+                    }
                     inspection_write: {
                         table: 'sys_security_acl'
                         id: '960d2fe0e214499b8cb067d549d46ba8'
@@ -84,6 +88,10 @@ declare global {
                     ride_read: {
                         table: 'sys_security_acl'
                         id: 'e1b803776f674972913cdd21cc45745e'
+                    }
+                    ride_status_utils: {
+                        table: 'sys_script_include'
+                        id: '2bbaf95cf5394809bc815639c197f58c'
                     }
                     ride_status_write: {
                         table: 'sys_security_acl'
