@@ -108,10 +108,20 @@ declare global {
                     src_server_inspections_js: {
                         table: 'sys_module'
                         id: 'b8fe550aefc64c289596125777c65c5a'
+                        deleted: true
+                    }
+                    src_server_inspections_ts: {
+                        table: 'sys_module'
+                        id: '13cd45c5bcf444dab64a7561d68810e0'
                     }
                     'src_server_ride-status-utils_js': {
                         table: 'sys_module'
                         id: 'b6408e5afc334595a5947a5b494c27c1'
+                        deleted: true
+                    }
+                    'src_server_ride-status-utils_ts': {
+                        table: 'sys_module'
+                        id: '2d1017a11f6646fe96d822cd2c46d344'
                     }
                 }
                 composite: [

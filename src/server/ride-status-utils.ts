@@ -1,8 +1,11 @@
 import { gs, GlideRecord } from '@servicenow/glide'
 
+type Ride = GlideRecord<'x_679488_rideops_ride'>
+type Inspection = GlideRecord<'x_679488_rideops_ride_inspection'>
+
 // False when the ride has a failed inspection today.
-export function canOpen(ride) {
-    const inspection = new GlideRecord('x_679488_rideops_ride_inspection')
+export function canOpen(ride: Ride): boolean {
+    const inspection: Inspection = new GlideRecord('x_679488_rideops_ride_inspection')
     inspection.addQuery('ride', ride.getUniqueValue())
     inspection.addQuery('result', 'fail')
     inspection.addQuery('sys_created_on', '>=', gs.beginningOfToday())
@@ -12,10 +15,10 @@ export function canOpen(ride) {
 }
 
 // Business rule script: block opening a ride after a failed inspection.
-export function blockOpenAfterFailedInspection(current) {
+export function blockOpenAfterFailedInspection(current: Ride) {
     if (!canOpen(current)) {
         gs.addErrorMessage(
-            `${current.getDisplayValue()} can't open: today's inspection failed.`)
+            `${current.getDisplayValue('name')} can't open: today's inspection failed.`)
         current.setAbortAction(true)
     }
 }
