@@ -4,7 +4,7 @@ The companion repo for **Fluent by Hand**, a video series from the ServiceNow De
 
 Every episode adds one piece to **Ride Ops**, a made-up app we build together for an imaginary theme park (rides, daily inspections, closures, and live wait times), and ends with a **Your Turn** challenge. This repo holds the answer to each one.
 
-> You are looking at `ep-1-5`: Ride Ops at the end of episode 1-5. Start with [`your-turn/1-5.md`](your-turn/1-5.md).
+> You are looking at `ep-2-6`: Ride Ops at the end of episode 2-6. Start with [`your-turn/2-6.md`](your-turn/2-6.md).
 
 ## How the repo is laid out
 
@@ -89,7 +89,7 @@ Two things to know before you install a tag on your own instance:
 
 | Episode | Title | Tag | Guide |
 |---|---|---|---|
-| 2-6 | Install Node, the SDK, and the Fluent VS Code extension | `ep-2-6` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-2-6/your-turn/2-6.md) |
+| 2-6 | Install Node, the SDK, and the Fluent VS Code extension | `ep-2-6` | [your-turn/2-6.md](your-turn/2-6.md) |
 | 2-7 | `now-sdk auth`: basic vs OAuth, aliases, MFA | `ep-2-7` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-2-7/your-turn/2-7.md) |
 | 2-8 | `now-sdk init` and the project structure | `ep-2-8` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-2-8/your-turn/2-8.md) |
 | 2-9 | The build/install loop (`build`, `install`, `clean`, `pack`) | `ep-2-9` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-2-9/your-turn/2-9.md) |
