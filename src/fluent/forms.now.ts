@@ -41,6 +41,8 @@ Form({
                 { field: 'state', type: 'table_field' },
                 { field: 'result', type: 'table_field' },
                 { field: 'failure_reason', type: 'table_field' },
+                // Your Turn (8-38)
+                { field: 'severity', type: 'table_field' },
             ],
         }],
     }],

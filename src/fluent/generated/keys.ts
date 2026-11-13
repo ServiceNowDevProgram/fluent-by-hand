@@ -5,6 +5,11 @@ declare global {
         namespace Internal {
             interface Keys extends KeysRegistry {
                 explicit: {
+                    assign_closure: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: 'a7e5e1e65b904ae2b1b411a256adfa1e'
+                        deleted: false
+                    }
                     block_negative_height: {
                         table: 'sys_script'
                         id: 'ae038f7e448b4a148d8f64f3d7f8dbfb'
@@ -16,6 +21,10 @@ declare global {
                     bom_json: {
                         table: 'sys_module'
                         id: '0e88cc71cc0d464aaf3a9dd800e079a9'
+                    }
+                    close_ride: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: '0560b367f4344999b1df845d4a89509d'
                     }
                     closure_teacups_storm: {
                         table: 'x_679488_rideops_closure'
@@ -32,6 +41,10 @@ declare global {
                     'date-fns@4.4.0/package.json': {
                         table: 'sys_module'
                         id: 'bd2dc33c0c6f42989ff44457cee55f82'
+                    }
+                    email_ride_lead: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: 'c716067f90f94f269e24460498a3ac1d'
                     }
                     emergency_stop: {
                         table: 'sys_ui_action'
@@ -60,6 +73,10 @@ declare global {
                     execute_rest_response_set_status: {
                         table: 'sys_scope_privilege'
                         id: 'e6c774084ce646fda3b38dc7d16118f1'
+                    }
+                    has_ride_lead: {
+                        table: 'sys_hub_flow_logic_instance_v2'
+                        id: 'a4684290fb7d447d95cdd5b02a791471'
                     }
                     inspection_failed_event: {
                         table: 'sysevent_register'
@@ -101,9 +118,21 @@ declare global {
                         table: 'sys_hub_action_instance_v2'
                         id: '1d8dd7f614c54765a370cc8b5d315133'
                     }
+                    log_no_lead: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: '460b7ffa406a4ad19557e404fa45ac94'
+                    }
+                    major_failure: {
+                        table: 'sys_hub_flow_logic_instance_v2'
+                        id: 'c3e3941e9a0546a8b4f0d00d056fbe35'
+                    }
                     min_height_warning: {
                         table: 'sys_script_client'
                         id: 'c0fc0ac37daa43d3a02e4d6d2639cade'
+                    }
+                    minor_failure: {
+                        table: 'sys_hub_flow_logic_instance_v2'
+                        id: 'e4a06691843e48abbe88adb097122bb4'
                     }
                     module_closures: {
                         table: 'sys_app_module'
@@ -136,6 +165,10 @@ declare global {
                     near_me_r: {
                         table: 'sp_row'
                         id: 'ddffe2a8899347bba63b9d46712433e3'
+                    }
+                    no_ride_lead: {
+                        table: 'sys_hub_flow_logic_instance_v2'
+                        id: 'f82ddfc88ea5463baf74f83e96dd5151'
                     }
                     on_inspection_failed: {
                         table: 'sysevent_script_action'
@@ -598,6 +631,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '30d0fba5d4854107ba82853c5613325f'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'severity'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '3187c603b4564d5aa841ca54b3e57d27'
                         key: {
@@ -806,6 +848,17 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: '515abcafc03e475d818c4077e4b59042'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'severity'
+                            value: 'minor'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '51c2bffd52b84fe28a31f9e9c3bf6050'
                         key: {
@@ -1000,6 +1053,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '72bd14c542b84d30aa75820423c4914a'
+                        key: {
+                            sys_ui_section: {
+                                id: '2b8b5c65364e464ea12ddef261f0a5b3'
+                                key: {
+                                    name: 'x_679488_rideops_ride_inspection'
+                                    caption: 'Ride Inspection'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'severity'
+                            position: '7'
+                        }
+                    },
+                    {
                         table: 'sys_user_role'
                         id: '730642fb68044cca92d9cc84501f2352'
                         key: {
@@ -1142,6 +1217,14 @@ declare global {
                                 }
                             }
                             field: 'wait_time'
+                        }
+                    },
+                    {
+                        table: 'sys_choice_set'
+                        id: '90e5fd40f0424e14b6572562adc7fca2'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'severity'
                         }
                     },
                     {
@@ -1374,6 +1457,14 @@ declare global {
                     },
                     {
                         table: 'sys_dictionary'
+                        id: 'b374db9ac433480d817b08ab2bc7c941'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'severity'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
                         id: 'b5efae9b09b64a1fa0ede0dbd23f5a94'
                         key: {
                             name: 'x_679488_rideops_closure'
@@ -1420,6 +1511,17 @@ declare global {
                                     sys_domain: 'global'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: 'b6c524296e024ae9b2388eafc14d27a9'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'severity'
+                            value: 'major'
+                            language: 'en'
+                            dependent_value: 'NULL'
                         }
                     },
                     {

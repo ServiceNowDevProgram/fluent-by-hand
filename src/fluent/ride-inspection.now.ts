@@ -30,5 +30,14 @@ export const x_679488_rideops_ride_inspection = Table({
             label: 'Failure reason',
             maxLength: 255,
         }),
+        // Your Turn (8-38): how bad a failure is.
+        severity: ChoiceColumn({
+            label: 'Severity',
+            choices: {
+                minor: { label: 'Minor' },
+                major: { label: 'Major' },
+            },
+            dropdown: 'dropdown_with_none',
+        }),
     },
 })
