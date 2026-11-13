@@ -131,6 +131,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_user_role'
+                        id: '10985e8637d94e80a45ccce04a996b64'
+                        key: {
+                            name: 'x_679488_rideops.ride_inspector'
+                        }
+                    },
+                    {
                         table: 'sys_db_object'
                         id: '129ea84813334857b4ed860903c62e70'
                         key: {
@@ -474,6 +481,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_user_role'
+                        id: '529b881e4bac4e92873182dd4865063f'
+                        key: {
+                            name: 'x_679488_rideops.guest_services'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '57420d2c068d4d7181692fb7dcceb726'
                         key: {
@@ -642,6 +656,13 @@ declare global {
                             }
                             element: 'failure_reason'
                             position: '6'
+                        }
+                    },
+                    {
+                        table: 'sys_user_role'
+                        id: '730642fb68044cca92d9cc84501f2352'
+                        key: {
+                            name: 'x_679488_rideops.ride_ops_manager'
                         }
                     },
                     {
@@ -1326,6 +1347,24 @@ declare global {
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'capacity'
+                        }
+                    },
+                    {
+                        table: 'sys_user_role_contains'
+                        id: 'e3a3caee15d84be68d3a3e27d8348f51'
+                        key: {
+                            role: {
+                                id: '730642fb68044cca92d9cc84501f2352'
+                                key: {
+                                    name: 'x_679488_rideops.ride_ops_manager'
+                                }
+                            }
+                            contains: {
+                                id: '10985e8637d94e80a45ccce04a996b64'
+                                key: {
+                                    name: 'x_679488_rideops.ride_inspector'
+                                }
+                            }
                         }
                     },
                     {
