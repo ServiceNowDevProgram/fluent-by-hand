@@ -1,0 +1,2 @@
+# now-sdk build --frozenKeys compares keys.ts byte for byte: keep it on LF line endings on every OS.
+src/fluent/generated/keys.ts text eol=lf
