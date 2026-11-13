@@ -19,3 +19,13 @@ CrossScopePrivilege({
     operation: 'execute',
     status: 'allowed',
 })
+
+// gs.eventQueue is a global Glide API too.
+CrossScopePrivilege({
+    $id: Now.ID['execute_glide_event_management'],
+    targetType: 'scriptable',
+    targetName: 'Glide API: event management',
+    targetScope: 'global',
+    operation: 'execute',
+    status: 'allowed',
+})

@@ -1,6 +1,8 @@
 import { BusinessRule } from '@servicenow/sdk/core'
 import { setInspectionTitle } from '../server/inspections'
 import { blockOpenAfterFailedInspection } from '../server/ride-status-utils'
+import { queueFailed } from '../server/inspection-events'
+import { queueClosed } from '../server/ride-events'
 
 BusinessRule({
     $id: Now.ID['block_negative_height'],
@@ -32,4 +34,25 @@ BusinessRule({
     action: ['update'],
     filterCondition: 'statusCHANGESTOopen',
     script: blockOpenAfterFailedInspection,
+})
+
+BusinessRule({
+    $id: Now.ID['queue_inspection_failed'],
+    name: 'Queue inspection failed',
+    table: 'x_679488_rideops_ride_inspection',
+    when: 'after',
+    action: ['update'],
+    filterCondition: 'resultCHANGESTOfail',
+    script: queueFailed,
+})
+
+// Your Turn: fire ride.closed when a ride closes.
+BusinessRule({
+    $id: Now.ID['queue_ride_closed'],
+    name: 'Queue ride closed',
+    table: 'x_679488_rideops_ride',
+    when: 'after',
+    action: ['update'],
+    filterCondition: 'statusCHANGESTOclosed',
+    script: queueClosed,
 })

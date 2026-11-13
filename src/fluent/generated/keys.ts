@@ -29,9 +29,17 @@ declare global {
                         table: 'sys_module'
                         id: 'bd2dc33c0c6f42989ff44457cee55f82'
                     }
+                    execute_glide_event_management: {
+                        table: 'sys_scope_privilege'
+                        id: '9d3fe43347b38350e52659db416d43d5'
+                    }
                     execute_glide_properties: {
                         table: 'sys_scope_privilege'
                         id: '9c5d603b47738350e52659db416d4380'
+                    }
+                    inspection_failed_event: {
+                        table: 'sysevent_register'
+                        id: '92b29a73aefa4e0da7f6d012491258b4'
                     }
                     inspection_max_age: {
                         table: 'sys_properties'
@@ -73,13 +81,33 @@ declare global {
                         table: 'sys_app_module'
                         id: 'fe539ff7d5354636a6adee1891ebe821'
                     }
+                    on_inspection_failed: {
+                        table: 'sysevent_script_action'
+                        id: 'defe9ebd638a422292a55df15ba65f54'
+                    }
+                    on_ride_closed: {
+                        table: 'sysevent_script_action'
+                        id: 'ad4a1a69c52b49cdb2cb84e4def56ba1'
+                    }
                     package_json: {
                         table: 'sys_module'
                         id: 'fd0c9b0ec91246aaaf38c143a2070e15'
                     }
+                    queue_inspection_failed: {
+                        table: 'sys_script'
+                        id: 'ab89bd55d9ba478793d4e7355c02b6f4'
+                    }
+                    queue_ride_closed: {
+                        table: 'sys_script'
+                        id: '6508a0794adc49d5b7160872446121bb'
+                    }
                     read_sys_user: {
                         table: 'sys_scope_privilege'
                         id: '02b8c2efe3fb4b08be480614b6b7753c'
+                    }
+                    ride_closed_event: {
+                        table: 'sysevent_register'
+                        id: 'de105538e8f64b9fb72fd796e275759f'
                     }
                     ride_drop_tower: {
                         table: 'x_679488_rideops_ride'
@@ -121,6 +149,10 @@ declare global {
                         table: 'sys_security_acl'
                         id: 'dd4bd3e17e4743d9ac026e8fc22fd6ef'
                     }
+                    'src_server_inspection-events_ts': {
+                        table: 'sys_module'
+                        id: 'e7635f99f667465780dd91138967ee20'
+                    }
                     src_server_inspections_js: {
                         table: 'sys_module'
                         id: 'b8fe550aefc64c289596125777c65c5a'
@@ -129,6 +161,10 @@ declare global {
                     src_server_inspections_ts: {
                         table: 'sys_module'
                         id: '13cd45c5bcf444dab64a7561d68810e0'
+                    }
+                    'src_server_ride-events_ts': {
+                        table: 'sys_module'
+                        id: '54e12589a4ac4719855e2ee91232d7d3'
                     }
                     'src_server_ride-status-utils_js': {
                         table: 'sys_module'
