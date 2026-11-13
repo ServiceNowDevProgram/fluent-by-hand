@@ -5,6 +5,14 @@ declare global {
         namespace Internal {
             interface Keys extends KeysRegistry {
                 explicit: {
+                    block_negative_height: {
+                        table: 'sys_script'
+                        id: 'ae038f7e448b4a148d8f64f3d7f8dbfb'
+                    }
+                    block_open_after_failed_inspection: {
+                        table: 'sys_script'
+                        id: '6da4a3785c424604b11090bee8d7a802'
+                    }
                     bom_json: {
                         table: 'sys_module'
                         id: '0e88cc71cc0d464aaf3a9dd800e079a9'
@@ -20,6 +28,10 @@ declare global {
                     inspection_result_write: {
                         table: 'sys_security_acl'
                         id: 'eaffe9991e044bdb852c03631c9449c8'
+                    }
+                    inspection_title: {
+                        table: 'sys_script'
+                        id: '2dfa50e2d4e24cb5b911bb45902963c1'
                     }
                     inspection_write: {
                         table: 'sys_security_acl'
