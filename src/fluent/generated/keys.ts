@@ -74,6 +74,10 @@ declare global {
                         table: 'sys_scope_privilege'
                         id: 'e6c774084ce646fda3b38dc7d16118f1'
                     }
+                    get_downtime_variables: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: '7e830d67a647406591cedd28b3d77de2'
+                    }
                     has_ride_lead: {
                         table: 'sys_hub_flow_logic_instance_v2'
                         id: 'a4684290fb7d447d95cdd5b02a791471'
@@ -117,6 +121,10 @@ declare global {
                     inspection_write: {
                         table: 'sys_security_acl'
                         id: '960d2fe0e214499b8cb067d549d46ba8'
+                    }
+                    log_downtime_request: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: '8ff76582b73c4477a1add1762d3dcfb2'
                     }
                     log_failed_inspection: {
                         table: 'sys_hub_action_instance_v2'
@@ -206,6 +214,10 @@ declare global {
                         table: 'sys_ui_action'
                         id: '563f043086c242f88c8256905704b997'
                     }
+                    report_ride_issue_item: {
+                        table: 'sc_cat_item'
+                        id: 'd59ea81d9c5d4d249cc714be8eb2d4a2'
+                    }
                     ride_api: {
                         table: 'sys_ws_definition'
                         id: '45b58724e4674485b99d1b42397ccdbe'
@@ -242,6 +254,18 @@ declare global {
                         table: 'sys_hub_trigger_instance_v2'
                         id: '9739dc46039f4f438579a780c5f0f6f0'
                     }
+                    ride_downtime_flow: {
+                        table: 'sys_hub_flow'
+                        id: '39310357c5284abda377c72fe6709f04'
+                    }
+                    ride_downtime_item: {
+                        table: 'sc_cat_item'
+                        id: 'b1211c5315bd415eb382676b9b9f3863'
+                    }
+                    ride_downtime_trigger: {
+                        table: 'sys_hub_trigger_instance_v2'
+                        id: '4946daa120314847b9605719ec0fee22'
+                    }
                     ride_drop_tower: {
                         table: 'x_679488_rideops_ride'
                         id: '819e5325a03a4b0e919ba8d68cb6e2cb'
@@ -258,9 +282,17 @@ declare global {
                         table: 'x_679488_rideops_ride'
                         id: '1584adfde27241f58393cbe61d81b58c'
                     }
+                    ride_ops_category: {
+                        table: 'sc_category'
+                        id: 'b16f67d645484cafbe13432a88385871'
+                    }
                     ride_ops_menu: {
                         table: 'sys_app_application'
                         id: '65e39e631fa34968a70b155c2331d22b'
+                    }
+                    ride_ops_user_criteria: {
+                        table: 'user_criteria'
+                        id: 'fc9bd38a43ee49999273adfcf796a8ac'
                     }
                     ride_read: {
                         table: 'sys_security_acl'
@@ -516,6 +548,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sc_cat_item_catalog'
+                        id: '1b337655df51465f89418d24c67f6ec2'
+                        key: {
+                            sc_cat_item: 'b1211c5315bd415eb382676b9b9f3863'
+                            sc_catalog: 'e0d08b13c3330100c8b837659bba8fb4'
+                        }
+                    },
+                    {
                         table: 'sys_number'
                         id: '1bafefd03dea46939e75ddc755824736'
                         key: {
@@ -758,6 +798,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sc_cat_item_catalog'
+                        id: '3a67e95d9cb3449484f045d7dc7cb6da'
+                        key: {
+                            sc_cat_item: 'd59ea81d9c5d4d249cc714be8eb2d4a2'
+                            sc_catalog: 'e0d08b13c3330100c8b837659bba8fb4'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '3a8014eebf1d41c29ec7a5833720925c'
                         key: {
@@ -784,6 +832,15 @@ declare global {
                             value: 'extreme'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'item_option_new'
+                        id: '413a590ff96a4fe6a98abc99691677bc'
+                        key: {
+                            cat_item: 'd59ea81d9c5d4d249cc714be8eb2d4a2'
+                            variable_set: 'NULL'
+                            name: 'ride'
                         }
                     },
                     {
@@ -823,6 +880,14 @@ declare global {
                             name: 'x_679488_rideops_ride'
                             element: 'park_zone'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sc_cat_item_category'
+                        id: '4ca708030a7e43b3aaa704ee5ca2977b'
+                        key: {
+                            sc_cat_item: 'd59ea81d9c5d4d249cc714be8eb2d4a2'
+                            sc_category: 'b16f67d645484cafbe13432a88385871'
                         }
                     },
                     {
@@ -1151,6 +1216,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sc_cat_item_user_criteria_mtom'
+                        id: '81fa03be0bf4444c9aed3dbbaf24876e'
+                        key: {
+                            sc_cat_item: 'b1211c5315bd415eb382676b9b9f3863'
+                            user_criteria: 'fc9bd38a43ee49999273adfcf796a8ac'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '85ab7e5e86014887b6b2157829dc5ad9'
                         key: {
@@ -1307,6 +1380,15 @@ declare global {
                         key: {
                             name: 'x_679488_rideops_ride_inspection'
                             element: 'result'
+                        }
+                    },
+                    {
+                        table: 'item_option_new'
+                        id: '9b354025d5b24694b4b89a306529561c'
+                        key: {
+                            cat_item: 'b1211c5315bd415eb382676b9b9f3863'
+                            variable_set: 'NULL'
+                            name: 'reason'
                         }
                     },
                     {
@@ -1472,6 +1554,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'item_option_new'
+                        id: 'b5152641111d43fe8fe3dfe09eae8b56'
+                        key: {
+                            cat_item: 'b1211c5315bd415eb382676b9b9f3863'
+                            variable_set: 'NULL'
+                            name: 'ride'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'b5efae9b09b64a1fa0ede0dbd23f5a94'
                         key: {
@@ -1555,6 +1646,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sc_cat_item_user_criteria_mtom'
+                        id: 'b8bf936b888b459796d12eff70949078'
+                        key: {
+                            sc_cat_item: 'd59ea81d9c5d4d249cc714be8eb2d4a2'
+                            user_criteria: 'fc9bd38a43ee49999273adfcf796a8ac'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'b93c803e34af42f2aea97d58a39efe15'
                         key: {
@@ -1629,6 +1728,14 @@ declare global {
                             name: 'x_679488_rideops_ride'
                             element: 'wait_time'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sc_cat_item_category'
+                        id: 'beb17aa2d62f4353bb9625e4d6640da9'
+                        key: {
+                            sc_cat_item: 'b1211c5315bd415eb382676b9b9f3863'
+                            sc_category: 'b16f67d645484cafbe13432a88385871'
                         }
                     },
                     {
@@ -1755,6 +1862,15 @@ declare global {
                                     name: 'x_679488_rideops.ride_ops_manager'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'item_option_new'
+                        id: 'd063e5deb86c4903a85eae26cec97ef3'
+                        key: {
+                            cat_item: 'b1211c5315bd415eb382676b9b9f3863'
+                            variable_set: 'NULL'
+                            name: 'start_time'
                         }
                     },
                     {
@@ -2002,6 +2118,15 @@ declare global {
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'thrill_level'
+                        }
+                    },
+                    {
+                        table: 'item_option_new'
+                        id: 'e6a93b0128754658bf953289414e9d16'
+                        key: {
+                            cat_item: 'd59ea81d9c5d4d249cc714be8eb2d4a2'
+                            variable_set: 'NULL'
+                            name: 'description'
                         }
                     },
                     {
