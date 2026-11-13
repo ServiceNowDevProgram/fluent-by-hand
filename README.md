@@ -4,7 +4,7 @@ The companion repo for **Fluent by Hand**, a video series from the ServiceNow De
 
 Every episode adds one piece to **Ride Ops**, a made-up app we build together for an imaginary theme park (rides, daily inspections, closures, and live wait times), and ends with a **Your Turn** challenge. This repo holds the answer to each one.
 
-> You are looking at `ep-8-40`: Ride Ops at the end of episode 8-40. Start with [`your-turn/8-40.md`](your-turn/8-40.md).
+> You are looking at `ep-8-41`: Ride Ops at the end of episode 8-41. Start with [`your-turn/8-41.md`](your-turn/8-41.md).
 
 ## How the repo is laid out
 
@@ -154,7 +154,7 @@ Two things to know before you install a tag on your own instance:
 | 8-38 | Flow logic and data | `ep-8-38` | [your-turn/8-38.md](your-turn/8-38.md) |
 | 8-39 | Email notifications | `ep-8-39` | [your-turn/8-39.md](your-turn/8-39.md) |
 | 8-40 | Catalog item and variables | `ep-8-40` | [your-turn/8-40.md](your-turn/8-40.md) |
-| 8-41 | SLAs | `ep-8-41` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-8-41/your-turn/8-41.md) |
+| 8-41 | SLAs | `ep-8-41` | [your-turn/8-41.md](your-turn/8-41.md) |
 
 ### Group 9: Testing & Lifecycle
 

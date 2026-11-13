@@ -118,6 +118,10 @@ declare global {
                         table: 'sys_script_include'
                         id: '65fd7f633a2b4b6b8f4c3c331d8eb8e6'
                     }
+                    inspection_within_2h: {
+                        table: 'contract_sla'
+                        id: '1c98ac35a14342259cddf4391db491fc'
+                    }
                     inspection_write: {
                         table: 'sys_security_acl'
                         id: '960d2fe0e214499b8cb067d549d46ba8'
@@ -213,6 +217,10 @@ declare global {
                     reopen_ride: {
                         table: 'sys_ui_action'
                         id: '563f043086c242f88c8256905704b997'
+                    }
+                    reopen_within_4h: {
+                        table: 'contract_sla'
+                        id: 'f82f985a38824297be929853b1b7f8cc'
                     }
                     report_ride_issue_item: {
                         table: 'sc_cat_item'
