@@ -78,6 +78,10 @@ declare global {
                         table: 'sys_hub_flow_logic_instance_v2'
                         id: 'a4684290fb7d447d95cdd5b02a791471'
                     }
+                    inspection_assigned: {
+                        table: 'sysevent_email_action'
+                        id: 'b39441e6e46d430d8e76c43d2b001cc3'
+                    }
                     inspection_failed_event: {
                         table: 'sysevent_register'
                         id: '92b29a73aefa4e0da7f6d012491258b4'
@@ -225,6 +229,10 @@ declare global {
                     ride_closed_flow: {
                         table: 'sys_hub_flow'
                         id: 'ca57459065a24323b5ac713585891e23'
+                    }
+                    ride_closed_lead: {
+                        table: 'sysevent_email_action'
+                        id: '282d4942681047f795f81e6825cef14c'
                     }
                     ride_closed_reminder: {
                         table: 'sys_script_client'
