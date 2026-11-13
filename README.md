@@ -4,7 +4,7 @@ The companion repo for **Fluent by Hand**, a video series from the ServiceNow De
 
 Every episode adds one piece to **Ride Ops**, a made-up app we build together for an imaginary theme park (rides, daily inspections, closures, and live wait times), and ends with a **Your Turn** challenge. This repo holds the answer to each one.
 
-> You are looking at `ep-4-18`: Ride Ops at the end of episode 4-18. Start with [`your-turn/4-18.md`](your-turn/4-18.md).
+> You are looking at `ep-4-19`: Ride Ops at the end of episode 4-19. Start with [`your-turn/4-19.md`](your-turn/4-19.md).
 
 ## How the repo is laid out
 
@@ -112,7 +112,7 @@ Two things to know before you install a tag on your own instance:
 | 4-16 | Column types: string, choice, reference, integer, date | `ep-4-16` | [your-turn/4-16.md](your-turn/4-16.md) |
 | 4-17 | Extending task, auto-numbering, and table options | `ep-4-17` | [your-turn/4-17.md](your-turn/4-17.md) |
 | 4-18 | The Record API: seed data and choices | `ep-4-18` | [your-turn/4-18.md](your-turn/4-18.md) |
-| 4-19 | Lists, forms, and the application menu | `ep-4-19` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-4-19/your-turn/4-19.md) |
+| 4-19 | Lists, forms, and the application menu | `ep-4-19` | [your-turn/4-19.md](your-turn/4-19.md) |
 
 ### Group 5: Security
 

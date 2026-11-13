@@ -13,6 +13,22 @@ declare global {
                         table: 'x_679488_rideops_closure'
                         id: '6dc2869a25af4f26bcc7b06ca757bad1'
                     }
+                    module_closures: {
+                        table: 'sys_app_module'
+                        id: '31aa6a1d7f564d078743b6eb71cbe6d1'
+                    }
+                    module_inspections: {
+                        table: 'sys_app_module'
+                        id: '89e4dffec545465c9d98f2f3000ff624'
+                    }
+                    module_open_rides: {
+                        table: 'sys_app_module'
+                        id: '420a9774ac3f4ff79197911bb5409a63'
+                    }
+                    module_rides: {
+                        table: 'sys_app_module'
+                        id: 'fe539ff7d5354636a6adee1891ebe821'
+                    }
                     package_json: {
                         table: 'sys_module'
                         id: 'fd0c9b0ec91246aaaf38c143a2070e15'
@@ -33,12 +49,49 @@ declare global {
                         table: 'x_679488_rideops_ride'
                         id: '1584adfde27241f58393cbe61d81b58c'
                     }
+                    ride_ops_menu: {
+                        table: 'sys_app_application'
+                        id: '65e39e631fa34968a70b155c2331d22b'
+                    }
                     ride_teacups: {
                         table: 'x_679488_rideops_ride'
                         id: 'ee64efc609c94099b2201ee488f9c586'
                     }
                 }
                 composite: [
+                    {
+                        table: 'sys_ui_form_section'
+                        id: '02e41593fcf1405ca096da404c6c0f44'
+                        key: {
+                            sys_ui_form: {
+                                id: '2f7655ae659647f5a4962bdee2373d19'
+                                key: {
+                                    name: 'x_679488_rideops_ride_inspection'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: '2b8b5c65364e464ea12ddef261f0a5b3'
+                                key: {
+                                    name: 'x_679488_rideops_ride_inspection'
+                                    caption: 'Ride Inspection'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                        }
+                    },
                     {
                         table: 'sys_choice_set'
                         id: '03935cf4dafb48a1a83c0865dfb42e02'
@@ -85,11 +138,99 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '182ce707d1c94953a6b23d67d7b4f1a4'
+                        key: {
+                            sys_ui_section: {
+                                id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    caption: 'Ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'capacity'
+                            position: '4'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '19d63bdcb5d747f0b24cec8c07a76106'
+                        key: {
+                            sys_ui_section: {
+                                id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    caption: 'Ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'opened_on'
+                            position: '6'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '1a9c0d590ee5459fb09c97048a666408'
+                        key: {
+                            sys_ui_section: {
+                                id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    caption: 'Ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'ride_lead'
+                            position: '7'
+                        }
+                    },
+                    {
                         table: 'sys_number'
                         id: '1bafefd03dea46939e75ddc755824736'
                         key: {
                             category: 'x_679488_rideops_closure'
                             prefix: 'CLS'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '2194162ddf6b43f59677a29471a0e8e7'
+                        key: {
+                            sys_ui_section: {
+                                id: '8a952af692754b269089091c3601a49d'
+                                key: {
+                                    name: 'x_679488_rideops_closure'
+                                    caption: 'Closure'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'reason'
+                            position: '2'
                         }
                     },
                     {
@@ -99,6 +240,49 @@ declare global {
                             name: 'x_679488_rideops_ride'
                             element: 'thrill_level'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: '2b8b5c65364e464ea12ddef261f0a5b3'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            caption: 'Ride Inspection'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form'
+                        id: '2da5fdc0324f4a7485ba0036a2d180a5'
+                        key: {
+                            name: 'x_679488_rideops_ride'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form'
+                        id: '2f7655ae659647f5a4962bdee2373d19'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
                         }
                     },
                     {
@@ -113,6 +297,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '31bc0cefd8d24b10ad77df406ad3868b'
+                        key: {
+                            list_id: {
+                                id: '356f41fc7ac24da1839a6ae32e7dbf49'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'min_height'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: '32f65a8cfb0f4b90871dae12f9cb3f34'
                         key: {
@@ -121,11 +328,50 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '337587ef00bc4758931e7e4c38c557e4'
+                        key: {
+                            sys_ui_section: {
+                                id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    caption: 'Ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'name'
+                            position: '0'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: '3468a4c9398649f1b3cb880e33859d39'
                         key: {
                             name: 'x_679488_rideops_ride_inspection'
                             element: 'result'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list'
+                        id: '356f41fc7ac24da1839a6ae32e7dbf49'
+                        key: {
+                            name: 'x_679488_rideops_ride'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
                         }
                     },
                     {
@@ -167,12 +413,56 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '437fab29dcbc404a873c570ffee89882'
+                        key: {
+                            sys_ui_section: {
+                                id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    caption: 'Ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'park_zone'
+                            position: '1'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '48c87a28482448b19fc8232765a1facf'
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'park_zone'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '50df7de3e99147deb9f5a39186dc3442'
+                        key: {
+                            sys_ui_section: {
+                                id: '2b8b5c65364e464ea12ddef261f0a5b3'
+                                key: {
+                                    name: 'x_679488_rideops_ride_inspection'
+                                    caption: 'Ride Inspection'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'short_description'
+                            position: '2'
                         }
                     },
                     {
@@ -189,6 +479,39 @@ declare global {
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form_section'
+                        id: '5b60b89a16794aeba2de49511498d42c'
+                        key: {
+                            sys_ui_form: {
+                                id: 'eff51694b4ca4578911db6ee5f5b4aec'
+                                key: {
+                                    name: 'x_679488_rideops_closure'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: '8a952af692754b269089091c3601a49d'
+                                key: {
+                                    name: 'x_679488_rideops_closure'
+                                    caption: 'Closure'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
                         }
                     },
                     {
@@ -238,6 +561,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '683681b91a6542308b0c78b7ed07d2a3'
+                        key: {
+                            sys_ui_section: {
+                                id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    caption: 'Ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'min_height'
+                            position: '3'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '6b74701da928409a936fe08a1bbf7b6f'
                         key: {
@@ -252,6 +597,51 @@ declare global {
                             name: 'x_679488_rideops_ride_inspection'
                             element: 'ride'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '6f0d973f6bf742a5b0b5c356d9572f91'
+                        key: {
+                            list_id: {
+                                id: '356f41fc7ac24da1839a6ae32e7dbf49'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'status'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '71248a871b734031a8366264344eaf8e'
+                        key: {
+                            sys_ui_section: {
+                                id: '2b8b5c65364e464ea12ddef261f0a5b3'
+                                key: {
+                                    name: 'x_679488_rideops_ride_inspection'
+                                    caption: 'Ride Inspection'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'failure_reason'
+                            position: '6'
                         }
                     },
                     {
@@ -318,6 +708,65 @@ declare global {
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'maintenance_group'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: '8a952af692754b269089091c3601a49d'
+                        key: {
+                            name: 'x_679488_rideops_closure'
+                            caption: 'Closure'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '8aa51dfea0734d689e1613adfe54ad63'
+                        key: {
+                            sys_ui_section: {
+                                id: '8a952af692754b269089091c3601a49d'
+                                key: {
+                                    name: 'x_679488_rideops_closure'
+                                    caption: 'Closure'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'number'
+                            position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '90ef79ababdb4312896e22446a7c9840'
+                        key: {
+                            sys_ui_section: {
+                                id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    caption: 'Ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'maintenance_group'
+                            position: '8'
                         }
                     },
                     {
@@ -407,6 +856,51 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: 'a744f4d495814504a69f1dc98ff7a01c'
+                        key: {
+                            list_id: {
+                                id: '356f41fc7ac24da1839a6ae32e7dbf49'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'name'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'aa821207a5184e24b9a20a22a39460c2'
+                        key: {
+                            sys_ui_section: {
+                                id: '2b8b5c65364e464ea12ddef261f0a5b3'
+                                key: {
+                                    name: 'x_679488_rideops_ride_inspection'
+                                    caption: 'Ride Inspection'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'number'
+                            position: '0'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'aabf7b9571b5471d8a8b9fdd98424117'
                         key: {
@@ -422,6 +916,28 @@ declare global {
                             name: 'x_679488_rideops_ride_inspection'
                             element: 'failure_reason'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'b26290e52f0944cf88ada3fe0ba45e70'
+                        key: {
+                            sys_ui_section: {
+                                id: '2b8b5c65364e464ea12ddef261f0a5b3'
+                                key: {
+                                    name: 'x_679488_rideops_ride_inspection'
+                                    caption: 'Ride Inspection'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'ride'
+                            position: '1'
                         }
                     },
                     {
@@ -442,6 +958,61 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_form_section'
+                        id: 'b6b622baf58341f682c7d5f2f7ba6154'
+                        key: {
+                            sys_ui_form: {
+                                id: '2da5fdc0324f4a7485ba0036a2d180a5'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    caption: 'Ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'b72746ae3df6470687cf9fa1e8fd5e73'
+                        key: {
+                            sys_ui_section: {
+                                id: '2b8b5c65364e464ea12ddef261f0a5b3'
+                                key: {
+                                    name: 'x_679488_rideops_ride_inspection'
+                                    caption: 'Ride Inspection'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'state'
+                            position: '4'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'b93c803e34af42f2aea97d58a39efe15'
                         key: {
@@ -454,6 +1025,50 @@ declare global {
                         id: 'baf66f003c514d1c93b2f2eee1aaa69c'
                         key: {
                             name: 'x_679488_rideops_ride'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'bb3c646297184605b42c37ec6bb79253'
+                        key: {
+                            sys_ui_section: {
+                                id: '8a952af692754b269089091c3601a49d'
+                                key: {
+                                    name: 'x_679488_rideops_closure'
+                                    caption: 'Closure'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'ride'
+                            position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'bbf0194a36d64bd1a37f961f90a4f1c8'
+                        key: {
+                            sys_ui_section: {
+                                id: '8a952af692754b269089091c3601a49d'
+                                key: {
+                                    name: 'x_679488_rideops_closure'
+                                    caption: 'Closure'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'state'
+                            position: '3'
                         }
                     },
                     {
@@ -500,12 +1115,146 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'ce2591486994404191cfc7254c53d3a5'
+                        key: {
+                            sys_ui_section: {
+                                id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    caption: 'Ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'status'
+                            position: '9'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: 'd2a8c55ce5d64bfb8d802a1538e335a4'
+                        key: {
+                            list_id: {
+                                id: '356f41fc7ac24da1839a6ae32e7dbf49'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'ride_lead'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'd70d35e207994558aa25af2bf0f82e19'
+                        key: {
+                            sys_ui_section: {
+                                id: '2b8b5c65364e464ea12ddef261f0a5b3'
+                                key: {
+                                    name: 'x_679488_rideops_ride_inspection'
+                                    caption: 'Ride Inspection'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'result'
+                            position: '5'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'd7ac81d9f7854f2ba815d8c4d1dbce51'
+                        key: {
+                            sys_ui_section: {
+                                id: '8a952af692754b269089091c3601a49d'
+                                key: {
+                                    name: 'x_679488_rideops_closure'
+                                    caption: 'Closure'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'short_description'
+                            position: '5'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: 'd8421ab8efdc44f08e85d26d60216502'
+                        key: {
+                            list_id: {
+                                id: '356f41fc7ac24da1839a6ae32e7dbf49'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'park_zone'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'db6fedd6f59a4763891ddd9078bea670'
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'maintenance_group'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'dbef0768d0c3405084e3fe7f25c6611a'
+                        key: {
+                            sys_ui_section: {
+                                id: '2b8b5c65364e464ea12ddef261f0a5b3'
+                                key: {
+                                    name: 'x_679488_rideops_ride_inspection'
+                                    caption: 'Ride Inspection'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'assigned_to'
+                            position: '3'
                         }
                     },
                     {
@@ -520,11 +1269,55 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'ddd6f2face3848e19657a6fe13ed9f7a'
+                        key: {
+                            sys_ui_section: {
+                                id: '8a952af692754b269089091c3601a49d'
+                                key: {
+                                    name: 'x_679488_rideops_closure'
+                                    caption: 'Closure'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'assigned_to'
+                            position: '4'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'de01813da17b46e7a11130c8eec6245b'
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'thrill_level'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'e07214d3818c4b358e4a6c2b287fcd3d'
+                        key: {
+                            sys_ui_section: {
+                                id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    caption: 'Ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'thrill_level'
+                            position: '2'
                         }
                     },
                     {
@@ -553,11 +1346,62 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_section'
+                        id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                        key: {
+                            name: 'x_679488_rideops_ride'
+                            caption: 'Ride'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form'
+                        id: 'eff51694b4ca4578911db6ee5f5b4aec'
+                        key: {
+                            name: 'x_679488_rideops_closure'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: 'f2628e7f157848b285e133470c81a6be'
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'park_zone'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'f2d45151f2c74c6aa0a847c7b83ccdcf'
+                        key: {
+                            sys_ui_section: {
+                                id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    caption: 'Ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'manufacturer'
+                            position: '5'
                         }
                     },
                     {
