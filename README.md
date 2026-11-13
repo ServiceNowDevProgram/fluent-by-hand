@@ -4,7 +4,7 @@ The companion repo for **Fluent by Hand**, a video series from the ServiceNow De
 
 Every episode adds one piece to **Ride Ops**, a made-up app we build together for an imaginary theme park (rides, daily inspections, closures, and live wait times), and ends with a **Your Turn** challenge. This repo holds the answer to each one.
 
-> You are looking at `ep-6-29`: Ride Ops at the end of episode 6-29. Start with [`your-turn/6-29.md`](your-turn/6-29.md).
+> You are looking at `ep-6-30`: Ride Ops at the end of episode 6-30. Start with [`your-turn/6-30.md`](your-turn/6-30.md).
 
 ## How the repo is laid out
 
@@ -133,7 +133,7 @@ Two things to know before you install a tag on your own instance:
 | 6-27 | Using third-party npm libraries | `ep-6-27` | [your-turn/6-27.md](your-turn/6-27.md) |
 | 6-28 | System properties | `ep-6-28` | [your-turn/6-28.md](your-turn/6-28.md) |
 | 6-29 | Script actions and events | `ep-6-29` | [your-turn/6-29.md](your-turn/6-29.md) |
-| 6-30 | Scripted REST API | `ep-6-30` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-6-30/your-turn/6-30.md) |
+| 6-30 | Scripted REST API | `ep-6-30` | [your-turn/6-30.md](your-turn/6-30.md) |
 
 ### Group 7: Client & UI
 

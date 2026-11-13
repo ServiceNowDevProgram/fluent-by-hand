@@ -37,6 +37,18 @@ declare global {
                         table: 'sys_scope_privilege'
                         id: '9c5d603b47738350e52659db416d4380'
                     }
+                    execute_rest_api_request: {
+                        table: 'sys_scope_privilege'
+                        id: 'fd503c3747b38350e52659db416d432e'
+                    }
+                    execute_rest_response_set_body: {
+                        table: 'sys_scope_privilege'
+                        id: '16503c3747b38350e52659db416d4348'
+                    }
+                    execute_rest_response_set_status: {
+                        table: 'sys_scope_privilege'
+                        id: 'e6c774084ce646fda3b38dc7d16118f1'
+                    }
                     inspection_failed_event: {
                         table: 'sysevent_register'
                         id: '92b29a73aefa4e0da7f6d012491258b4'
@@ -105,6 +117,22 @@ declare global {
                         table: 'sys_scope_privilege'
                         id: '02b8c2efe3fb4b08be480614b6b7753c'
                     }
+                    ride_api: {
+                        table: 'sys_ws_definition'
+                        id: '45b58724e4674485b99d1b42397ccdbe'
+                    }
+                    ride_api_get: {
+                        table: 'sys_ws_operation'
+                        id: '608eb9a5592d4d02909afcf84e0e0db2'
+                    }
+                    ride_api_v1: {
+                        table: 'sys_ws_version'
+                        id: '5add1f26159f4319a3a5f91dd7c207a3'
+                    }
+                    ride_api_wait_times: {
+                        table: 'sys_ws_operation'
+                        id: '55bfe4b050894fa2b66ed2a7eb2fc449'
+                    }
                     ride_closed_event: {
                         table: 'sysevent_register'
                         id: 'de105538e8f64b9fb72fd796e275759f'
@@ -161,6 +189,10 @@ declare global {
                     src_server_inspections_ts: {
                         table: 'sys_module'
                         id: '13cd45c5bcf444dab64a7561d68810e0'
+                    }
+                    'src_server_ride-api_ts': {
+                        table: 'sys_module'
+                        id: '5e243f0fdb7141318b405730eaa6e61c'
                     }
                     'src_server_ride-events_ts': {
                         table: 'sys_module'
@@ -1118,6 +1150,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: 'ad2fc489edda4da8b8fe65f3918944de'
+                        key: {
+                            name: 'x_679488_rideops_ride'
+                            element: 'wait_time'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'ad5fd5a2f40e4183a437e45f3af11106'
                         key: {
@@ -1289,6 +1329,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: 'bcc65ad9239a498482f24405e5098aa4'
+                        key: {
+                            name: 'x_679488_rideops_ride'
+                            element: 'wait_time'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'c11c5b03299243afa5b5805ee9c175db'
                         key: {
@@ -1355,6 +1404,28 @@ declare global {
                             }
                             element: 'status'
                             position: '9'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'cfa3fd84fe6640a08e66db30ba8c61fd'
+                        key: {
+                            sys_ui_section: {
+                                id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    caption: 'Ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'wait_time'
+                            position: '10'
                         }
                     },
                     {

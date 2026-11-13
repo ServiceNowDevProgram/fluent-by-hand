@@ -64,6 +64,8 @@ Form({
                 { field: 'ride_lead', type: 'table_field' },
                 { field: 'maintenance_group', type: 'table_field' },
                 { field: 'status', type: 'table_field' },
+                // Your Turn (6-30)
+                { field: 'wait_time', type: 'table_field' },
             ],
         }],
     }],

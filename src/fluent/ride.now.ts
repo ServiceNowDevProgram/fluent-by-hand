@@ -64,5 +64,9 @@ export const x_679488_rideops_ride = Table({
             label: 'Ride lead',
             referenceTable: 'sys_user',
         }),
+        // Your Turn (6-30): current wait in minutes.
+        wait_time: IntegerColumn({
+            label: 'Wait time (min)',
+        }),
     },
 })

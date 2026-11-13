@@ -29,3 +29,31 @@ CrossScopePrivilege({
     operation: 'execute',
     status: 'allowed',
 })
+
+// Scripted REST handlers: the request object and the response methods we call.
+CrossScopePrivilege({
+    $id: Now.ID['execute_rest_api_request'],
+    targetType: 'scriptable',
+    targetName: 'RESTAPIRequest',
+    targetScope: 'global',
+    operation: 'execute',
+    status: 'allowed',
+})
+
+CrossScopePrivilege({
+    $id: Now.ID['execute_rest_response_set_body'],
+    targetType: 'scriptable',
+    targetName: 'ScriptableServiceResultBuilder.setBody',
+    targetScope: 'global',
+    operation: 'execute',
+    status: 'allowed',
+})
+
+CrossScopePrivilege({
+    $id: Now.ID['execute_rest_response_set_status'],
+    targetType: 'scriptable',
+    targetName: 'ScriptableServiceResultBuilder.setStatus',
+    targetScope: 'global',
+    operation: 'execute',
+    status: 'allowed',
+})

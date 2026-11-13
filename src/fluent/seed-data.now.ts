@@ -12,6 +12,7 @@ export const teacups = Record({
         park_zone: 'kiddieland',
         min_height: 36,
         status: 'open',
+        wait_time: 10,
         ride_lead: rideLead,
     },
 })
@@ -38,6 +39,7 @@ export const kiddieCoaster = Record({
         park_zone: 'kiddieland',
         min_height: 36,
         status: 'open',
+        wait_time: 15,
         ride_lead: rideLead,
     },
 })
@@ -51,6 +53,7 @@ export const logFlume = Record({
         park_zone: 'lagoon',
         min_height: 42,
         status: 'open',
+        wait_time: 45,
         ride_lead: rideLead,
     },
 })
@@ -64,6 +67,7 @@ export const mineTrain = Record({
         park_zone: 'frontier',
         min_height: 44,
         status: 'closed',
+        wait_time: 0,
         ride_lead: rideLead,
     },
 })
@@ -77,6 +81,7 @@ export const dropTower = Record({
         park_zone: 'frontier',
         min_height: 52,
         status: 'open',
+        wait_time: 30,
         ride_lead: rideLead,
     },
 })
