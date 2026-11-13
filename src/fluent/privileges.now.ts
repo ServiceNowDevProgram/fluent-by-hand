@@ -57,3 +57,13 @@ CrossScopePrivilege({
     operation: 'execute',
     status: 'allowed',
 })
+
+// UI action scripts call current.update(); enforcing mode needs GlideRecord.update declared.
+CrossScopePrivilege({
+    $id: Now.ID['execute_glide_record_update'],
+    targetType: 'scriptable',
+    targetName: 'GlideRecord.update',
+    targetScope: 'global',
+    operation: 'execute',
+    status: 'allowed',
+})

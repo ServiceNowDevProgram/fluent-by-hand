@@ -29,6 +29,10 @@ declare global {
                         table: 'sys_module'
                         id: 'bd2dc33c0c6f42989ff44457cee55f82'
                     }
+                    emergency_stop: {
+                        table: 'sys_ui_action'
+                        id: '72d27a255910408c84e537de4a527959'
+                    }
                     execute_glide_event_management: {
                         table: 'sys_scope_privilege'
                         id: '9d3fe43347b38350e52659db416d43d5'
@@ -36,6 +40,10 @@ declare global {
                     execute_glide_properties: {
                         table: 'sys_scope_privilege'
                         id: '9c5d603b47738350e52659db416d4380'
+                    }
+                    execute_glide_record_update: {
+                        table: 'sys_scope_privilege'
+                        id: 'd382f4ff93b743508543b2597bba100a'
                     }
                     execute_rest_api_request: {
                         table: 'sys_scope_privilege'
@@ -120,6 +128,10 @@ declare global {
                     read_sys_user: {
                         table: 'sys_scope_privilege'
                         id: '02b8c2efe3fb4b08be480614b6b7753c'
+                    }
+                    reopen_ride: {
+                        table: 'sys_ui_action'
+                        id: '563f043086c242f88c8256905704b997'
                     }
                     ride_api: {
                         table: 'sys_ws_definition'
@@ -1131,6 +1143,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_action_role'
+                        id: 'a5d2949bcffc4a5a95496c7cec9c07e8'
+                        key: {
+                            sys_ui_action: '563f043086c242f88c8256905704b997'
+                            sys_user_role: {
+                                id: '730642fb68044cca92d9cc84501f2352'
+                                key: {
+                                    name: 'x_679488_rideops.ride_ops_manager'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'a636392ec39140d39ab85211542af34b'
                         key: {
@@ -1653,6 +1678,19 @@ declare global {
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'thrill_level'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_action_role'
+                        id: 'df2e99793e0045ef990c483c55f479db'
+                        key: {
+                            sys_ui_action: '72d27a255910408c84e537de4a527959'
+                            sys_user_role: {
+                                id: '730642fb68044cca92d9cc84501f2352'
+                                key: {
+                                    name: 'x_679488_rideops.ride_ops_manager'
+                                }
+                            }
                         }
                     },
                     {
