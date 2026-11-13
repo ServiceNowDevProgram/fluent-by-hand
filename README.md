@@ -4,7 +4,7 @@ The companion repo for **Fluent by Hand**, a video series from the ServiceNow De
 
 Every episode adds one piece to **Ride Ops**, a made-up app we build together for an imaginary theme park (rides, daily inspections, closures, and live wait times), and ends with a **Your Turn** challenge. This repo holds the answer to each one.
 
-> You are looking at `ep-9-43`: Ride Ops at the end of episode 9-43. Start with [`your-turn/9-43.md`](your-turn/9-43.md).
+> You are looking at `ep-9-44`: Ride Ops at the end of episode 9-44. Start with [`your-turn/9-44.md`](your-turn/9-44.md).
 
 ## How the repo is laid out
 
@@ -162,7 +162,7 @@ Two things to know before you install a tag on your own instance:
 |---|---|---|---|
 | 9-42 | ATF tests in Fluent | `ep-9-42` | [your-turn/9-42.md](your-turn/9-42.md) |
 | 9-43 | `dependencies` and `download`: using other scopes' types | `ep-9-43` | [your-turn/9-43.md](your-turn/9-43.md) |
-| 9-44 | `transform`: converting an existing app and two-way sync | `ep-9-44` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-9-44/your-turn/9-44.md) |
+| 9-44 | `transform`: converting an existing app and two-way sync | `ep-9-44` | [your-turn/9-44.md](your-turn/9-44.md) |
 | 9-45 | Git and CI: headless `install` with `SN_SDK_*` env vars | `ep-9-45` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-9-45/your-turn/9-45.md) |
 | 9-46 | Troubleshooting: `keys.ts` conflicts, global APIs in `src/server`, frozen keys | `ep-9-46` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-9-46/your-turn/9-46.md) |
 | 9-47 | Wrap-up: you built Ride Ops by hand, now hand it to an agent | `ep-9-47` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-9-47/your-turn/9-47.md) |
