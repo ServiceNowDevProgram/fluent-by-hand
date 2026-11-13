@@ -21,6 +21,10 @@ declare global {
                         table: 'x_679488_rideops_closure'
                         id: '6dc2869a25af4f26bcc7b06ca757bad1'
                     }
+                    create_closure: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: 'd03094049bab44128db5e8d1c506c2d9'
+                    }
                     'date-fns@4.4.0/index.js': {
                         table: 'sys_module'
                         id: '428c2286d8b94c0c8227bd5186b60bc9'
@@ -61,6 +65,14 @@ declare global {
                         table: 'sysevent_register'
                         id: '92b29a73aefa4e0da7f6d012491258b4'
                     }
+                    inspection_failed_flow: {
+                        table: 'sys_hub_flow'
+                        id: '6f0f1a786e5549e99f0b7d87a2319a0d'
+                    }
+                    inspection_failed_trigger: {
+                        table: 'sys_hub_trigger_instance_v2'
+                        id: 'c5c4d5b71646470e885ef402a1a4f706'
+                    }
                     inspection_max_age: {
                         table: 'sys_properties'
                         id: '115efb58130e4dd4ba0ab92d3f6108d3'
@@ -84,6 +96,10 @@ declare global {
                     inspection_write: {
                         table: 'sys_security_acl'
                         id: '960d2fe0e214499b8cb067d549d46ba8'
+                    }
+                    log_failed_inspection: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: '1d8dd7f614c54765a370cc8b5d315133'
                     }
                     min_height_warning: {
                         table: 'sys_script_client'
@@ -173,9 +189,17 @@ declare global {
                         table: 'sysevent_register'
                         id: 'de105538e8f64b9fb72fd796e275759f'
                     }
+                    ride_closed_flow: {
+                        table: 'sys_hub_flow'
+                        id: 'ca57459065a24323b5ac713585891e23'
+                    }
                     ride_closed_reminder: {
                         table: 'sys_script_client'
                         id: '848154270b4145c59783c2085667f20c'
+                    }
+                    ride_closed_trigger: {
+                        table: 'sys_hub_trigger_instance_v2'
+                        id: '9739dc46039f4f438579a780c5f0f6f0'
                     }
                     ride_drop_tower: {
                         table: 'x_679488_rideops_ride'
