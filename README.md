@@ -4,7 +4,7 @@ The companion repo for **Fluent by Hand**, a video series from the ServiceNow De
 
 Every episode adds one piece to **Ride Ops**, a made-up app we build together for an imaginary theme park (rides, daily inspections, closures, and live wait times), and ends with a **Your Turn** challenge. This repo holds the answer to each one.
 
-> You are looking at `ep-0-1`: Ride Ops at the end of episode 0-1. Start with [`your-turn/0-1.md`](your-turn/0-1.md).
+> You are looking at `ep-0-2`: Ride Ops at the end of episode 0-2. Start with [`your-turn/0-2.md`](your-turn/0-2.md).
 
 ## How the repo is laid out
 
@@ -74,7 +74,7 @@ Two things to know before you install a tag on your own instance:
 | Episode | Title | Tag | Guide |
 |---|---|---|---|
 | 0-1 | [Fluent by Hand: what this series is and how it pairs with Build Anywhere](https://www.youtube.com/watch?v=V8ZpgJbXZa4) | `ep-0-1` | [your-turn/0-1.md](your-turn/0-1.md) |
-| 0-2 | How to use this series: watch first, then build it yourself | `ep-0-2` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-0-2/your-turn/0-2.md) |
+| 0-2 | How to use this series: watch first, then build it yourself | `ep-0-2` | [your-turn/0-2.md](your-turn/0-2.md) |
 
 ### Group 1: What Fluent Is
 
