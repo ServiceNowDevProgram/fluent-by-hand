@@ -21,6 +21,14 @@ declare global {
                         table: 'x_679488_rideops_closure'
                         id: '6dc2869a25af4f26bcc7b06ca757bad1'
                     }
+                    'date-fns@4.4.0/index.js': {
+                        table: 'sys_module'
+                        id: '428c2286d8b94c0c8227bd5186b60bc9'
+                    }
+                    'date-fns@4.4.0/package.json': {
+                        table: 'sys_module'
+                        id: 'bd2dc33c0c6f42989ff44457cee55f82'
+                    }
                     inspection_read: {
                         table: 'sys_security_acl'
                         id: '01797be18cbe429fba089f56f2b267ba'
