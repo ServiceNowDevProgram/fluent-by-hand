@@ -387,6 +387,10 @@ declare global {
                         table: 'sys_module'
                         id: '13cd45c5bcf444dab64a7561d68810e0'
                     }
+                    src_server_locations_ts: {
+                        table: 'sys_module'
+                        id: '50f363b0abdd4e56a2366cbed1f7ee57'
+                    }
                     'src_server_ride-api_ts': {
                         table: 'sys_module'
                         id: '5e243f0fdb7141318b405730eaa6e61c'
