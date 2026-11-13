@@ -226,6 +226,14 @@ declare global {
                         table: 'sys_module'
                         id: 'fd0c9b0ec91246aaaf38c143a2070e15'
                     }
+                    park_close_hour: {
+                        table: 'sys_properties'
+                        id: '68d8e978974b4cdd9043173e86be6575'
+                    }
+                    park_open_hour: {
+                        table: 'sys_properties'
+                        id: 'ca9d98c887d449239be91d72da382b64'
+                    }
                     queue_inspection_failed: {
                         table: 'sys_script'
                         id: 'ab89bd55d9ba478793d4e7355c02b6f4'
@@ -398,6 +406,10 @@ declare global {
                     'src_server_ride-events_ts': {
                         table: 'sys_module'
                         id: '54e12589a4ac4719855e2ee91232d7d3'
+                    }
+                    'src_server_ride-status_ts': {
+                        table: 'sys_module'
+                        id: 'fcb258a021ca4eb4a0e9dda049622832'
                     }
                     'src_server_ride-status-utils_js': {
                         table: 'sys_module'
