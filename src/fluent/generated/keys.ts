@@ -9,9 +9,33 @@ declare global {
                         table: 'sys_module'
                         id: '0e88cc71cc0d464aaf3a9dd800e079a9'
                     }
+                    closure_teacups_storm: {
+                        table: 'x_679488_rideops_closure'
+                        id: '6dc2869a25af4f26bcc7b06ca757bad1'
+                    }
                     package_json: {
                         table: 'sys_module'
                         id: 'fd0c9b0ec91246aaaf38c143a2070e15'
+                    }
+                    ride_drop_tower: {
+                        table: 'x_679488_rideops_ride'
+                        id: '819e5325a03a4b0e919ba8d68cb6e2cb'
+                    }
+                    ride_kiddie_coaster: {
+                        table: 'x_679488_rideops_ride'
+                        id: 'b4cede930a054218931f937ee451e196'
+                    }
+                    ride_log_flume: {
+                        table: 'x_679488_rideops_ride'
+                        id: 'b2b645049427427495894d883afd96d0'
+                    }
+                    ride_mine_train: {
+                        table: 'x_679488_rideops_ride'
+                        id: '1584adfde27241f58393cbe61d81b58c'
+                    }
+                    ride_teacups: {
+                        table: 'x_679488_rideops_ride'
+                        id: 'ee64efc609c94099b2201ee488f9c586'
                     }
                 }
                 composite: [
