@@ -16,6 +16,25 @@ declare global {
                 }
                 composite: [
                     {
+                        table: 'sys_choice_set'
+                        id: '03935cf4dafb48a1a83c0865dfb42e02'
+                        key: {
+                            name: 'x_679488_rideops_closure'
+                            element: 'reason'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '0841f91ddc964af8903663481d297e45'
+                        key: {
+                            name: 'x_679488_rideops_closure'
+                            element: 'reason'
+                            value: 'mechanical'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '0ef60a665a8241d4a7746630227e23b1'
                         key: {
@@ -24,6 +43,29 @@ declare global {
                             value: 'closed'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '104952b0363b479c9b972941e3b0d7ed'
+                        key: {
+                            name: 'x_679488_rideops_closure'
+                            element: 'ride'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: '129ea84813334857b4ed860903c62e70'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                        }
+                    },
+                    {
+                        table: 'sys_number'
+                        id: '1bafefd03dea46939e75ddc755824736'
+                        key: {
+                            category: 'x_679488_rideops_closure'
+                            prefix: 'CLS'
                         }
                     },
                     {
@@ -36,11 +78,30 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: '3187c603b4564d5aa841ca54b3e57d27'
+                        key: {
+                            name: 'x_679488_rideops_closure'
+                            element: 'reason'
+                            value: 'weather'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: '32f65a8cfb0f4b90871dae12f9cb3f34'
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'status'
+                        }
+                    },
+                    {
+                        table: 'sys_choice_set'
+                        id: '3468a4c9398649f1b3cb880e33859d39'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'result'
                         }
                     },
                     {
@@ -53,6 +114,17 @@ declare global {
                     },
                     {
                         table: 'sys_choice'
+                        id: '3a8014eebf1d41c29ec7a5833720925c'
+                        key: {
+                            name: 'x_679488_rideops_closure'
+                            element: 'reason'
+                            value: 'inspection'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
                         id: '4051237a306b4b1fb7a1dc784ce1d426'
                         key: {
                             name: 'x_679488_rideops_ride'
@@ -60,6 +132,14 @@ declare global {
                             value: 'extreme'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '414ae148c4bf4d889d70c4f4a6d5243f'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'NULL'
                         }
                     },
                     {
@@ -88,6 +168,25 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: '5be9dacd610a4c0fab9a0831d82d6263'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'result'
+                            value: 'pass'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '5e54b06d0d2d4f5b937f89d88958848f'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'failure_reason'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '5ed956f055844a3baf5ea198cd71fea7'
                         key: {
@@ -97,11 +196,38 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '5eeef31169dd414fa929c8f7db1bd1e1'
+                        key: {
+                            name: 'x_679488_rideops_closure'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '6360ef2d0b47400ca84f96c7c99310bb'
+                        key: {
+                            name: 'x_679488_rideops_closure'
+                            element: 'reason'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '6b74701da928409a936fe08a1bbf7b6f'
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'status'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '6ca3d2c357e848bb9843b72cb5bec8f5'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'ride'
+                            language: 'en'
                         }
                     },
                     {
@@ -190,6 +316,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'ua_table_licensing_config'
+                        id: '951dd152f3d7402aa8e76870c24ce21a'
+                        key: {
+                            name: 'x_679488_rideops_closure'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '959fb4c0980a4cbf87233628bea6da4a'
                         key: {
@@ -201,12 +334,43 @@ declare global {
                         }
                     },
                     {
+                        table: 'ua_table_licensing_config'
+                        id: '980837d5616b419a82289a36d99754f1'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '98098e351e30460fa7c8ddf84cbc1ac3'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'result'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '9c2e60ae204c40aca709f536c98a557f'
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'capacity'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '9e5aefd18fef4d6b8238f518f49dd355'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: 'a579f1107d3b4f02a04727ba9ff1b5b8'
+                        key: {
+                            name: 'x_679488_rideops_closure'
                         }
                     },
                     {
@@ -229,11 +393,36 @@ declare global {
                     },
                     {
                         table: 'sys_documentation'
+                        id: 'ad5fd5a2f40e4183a437e45f3af11106'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'failure_reason'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'b5efae9b09b64a1fa0ede0dbd23f5a94'
+                        key: {
+                            name: 'x_679488_rideops_closure'
+                            element: 'reason'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
                         id: 'b67d5667871b49768733072a412b0807'
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'manufacturer'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'b93c803e34af42f2aea97d58a39efe15'
+                        key: {
+                            name: 'x_679488_rideops_closure'
+                            element: 'NULL'
                         }
                     },
                     {
@@ -258,6 +447,32 @@ declare global {
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'opened_on'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'c53040dac5d24e6d915132c31a366b8a'
+                        key: {
+                            name: 'x_679488_rideops_closure'
+                            element: 'ride'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'c632ff4cb3434a3d901ffe592ed2953a'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'ride'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'c8c628b9de164b7dabc326014c5fde89'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'result'
+                            language: 'en'
                         }
                     },
                     {
@@ -326,6 +541,25 @@ declare global {
                         id: 'f53fb065d4fb4b4f88ead49634eb2d73'
                         key: {
                             name: 'x_679488_rideops_ride'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: 'f8373804907847faa8b744285e4b7e4e'
+                        key: {
+                            name: 'x_679488_rideops_ride_inspection'
+                            element: 'result'
+                            value: 'fail'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_number'
+                        id: 'fb1a19fc55784531a7f57b1696c1bc2b'
+                        key: {
+                            category: 'x_679488_rideops_ride_inspection'
+                            prefix: 'INSP'
                         }
                     },
                 ]
