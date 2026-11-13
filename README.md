@@ -4,7 +4,7 @@ The companion repo for **Fluent by Hand**, a video series from the ServiceNow De
 
 Every episode adds one piece to **Ride Ops**, a made-up app we build together for an imaginary theme park (rides, daily inspections, closures, and live wait times), and ends with a **Your Turn** challenge. This repo holds the answer to each one.
 
-> You are looking at `ep-3-13`: Ride Ops at the end of episode 3-13. Start with [`your-turn/3-13.md`](your-turn/3-13.md).
+> You are looking at `ep-3-14`: Ride Ops at the end of episode 3-14. Start with [`your-turn/3-14.md`](your-turn/3-14.md).
 
 ## How the repo is laid out
 
@@ -102,7 +102,7 @@ Two things to know before you install a tag on your own instance:
 | 3-11 | `Now.ID` and `keys.ts`: how Fluent tracks identity | `ep-3-11` | [your-turn/3-11.md](your-turn/3-11.md) |
 | 3-12 | `Now.ref`, `Now.include`, `Now.attach` | `ep-3-12` | [your-turn/3-12.md](your-turn/3-12.md) |
 | 3-13 | Just enough TypeScript for Fluent (for ES5 ServiceNow devs) | `ep-3-13` | [your-turn/3-13.md](your-turn/3-13.md) |
-| 3-14 | Reading the API reference and `now-sdk explain`, no AI | `ep-3-14` | [on GitHub](https://github.com/ServiceNowDevProgram/fluent-by-hand/blob/ep-3-14/your-turn/3-14.md) |
+| 3-14 | Reading the API reference and `now-sdk explain`, no AI | `ep-3-14` | [your-turn/3-14.md](your-turn/3-14.md) |
 
 ### Group 4: Data Model
 
