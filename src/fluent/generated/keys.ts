@@ -45,6 +45,10 @@ declare global {
                         table: 'sys_module'
                         id: 'fd0c9b0ec91246aaaf38c143a2070e15'
                     }
+                    read_sys_user: {
+                        table: 'sys_scope_privilege'
+                        id: '02b8c2efe3fb4b08be480614b6b7753c'
+                    }
                     ride_drop_tower: {
                         table: 'x_679488_rideops_ride'
                         id: '819e5325a03a4b0e919ba8d68cb6e2cb'

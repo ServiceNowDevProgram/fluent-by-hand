@@ -1,5 +1,8 @@
 {
     "scope": "x_679488_rideops",
     "scopeId": "c3c8772ac48f44b6a44f9233209546f1",
-    "name": "Ride Ops"
+    "name": "Ride Ops",
+    "accessControls": {
+        "runtimeAccessTracking": "enforcing"
+    }
 }
