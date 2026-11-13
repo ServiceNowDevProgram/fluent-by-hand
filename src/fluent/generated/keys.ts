@@ -13,6 +13,18 @@ declare global {
                         table: 'x_679488_rideops_closure'
                         id: '6dc2869a25af4f26bcc7b06ca757bad1'
                     }
+                    inspection_read: {
+                        table: 'sys_security_acl'
+                        id: '01797be18cbe429fba089f56f2b267ba'
+                    }
+                    inspection_result_write: {
+                        table: 'sys_security_acl'
+                        id: 'eaffe9991e044bdb852c03631c9449c8'
+                    }
+                    inspection_write: {
+                        table: 'sys_security_acl'
+                        id: '960d2fe0e214499b8cb067d549d46ba8'
+                    }
                     module_closures: {
                         table: 'sys_app_module'
                         id: '31aa6a1d7f564d078743b6eb71cbe6d1'
@@ -53,9 +65,21 @@ declare global {
                         table: 'sys_app_application'
                         id: '65e39e631fa34968a70b155c2331d22b'
                     }
+                    ride_read: {
+                        table: 'sys_security_acl'
+                        id: 'e1b803776f674972913cdd21cc45745e'
+                    }
+                    ride_status_write: {
+                        table: 'sys_security_acl'
+                        id: 'fb2bbee44a4a45759fe96035ddd31285'
+                    }
                     ride_teacups: {
                         table: 'x_679488_rideops_ride'
                         id: 'ee64efc609c94099b2201ee488f9c586'
+                    }
+                    ride_write: {
+                        table: 'sys_security_acl'
+                        id: 'dd4bd3e17e4743d9ac026e8fc22fd6ef'
                     }
                 }
                 composite: [
@@ -112,6 +136,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '09d652812afe43e6a24a545695053c92'
+                        key: {
+                            sys_security_acl: '960d2fe0e214499b8cb067d549d46ba8'
+                            sys_user_role: {
+                                id: '10985e8637d94e80a45ccce04a996b64'
+                                key: {
+                                    name: 'x_679488_rideops.ride_inspector'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '0ef60a665a8241d4a7746630227e23b1'
                         key: {
@@ -142,6 +179,19 @@ declare global {
                         id: '129ea84813334857b4ed860903c62e70'
                         key: {
                             name: 'x_679488_rideops_ride_inspection'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '138ed115f0034c21961cb33a182002b3'
+                        key: {
+                            sys_security_acl: 'dd4bd3e17e4743d9ac026e8fc22fd6ef'
+                            sys_user_role: {
+                                id: '10985e8637d94e80a45ccce04a996b64'
+                                key: {
+                                    name: 'x_679488_rideops.ride_inspector'
+                                }
+                            }
                         }
                     },
                     {
@@ -238,6 +288,32 @@ declare global {
                             }
                             element: 'reason'
                             position: '2'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '231c4c94ee0b481ab8affd8497013c29'
+                        key: {
+                            sys_security_acl: 'eaffe9991e044bdb852c03631c9449c8'
+                            sys_user_role: {
+                                id: '10985e8637d94e80a45ccce04a996b64'
+                                key: {
+                                    name: 'x_679488_rideops.ride_inspector'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '276170929257465189a3c53b30ce0b3b'
+                        key: {
+                            sys_security_acl: '01797be18cbe429fba089f56f2b267ba'
+                            sys_user_role: {
+                                id: '529b881e4bac4e92873182dd4865063f'
+                                key: {
+                                    name: 'x_679488_rideops.guest_services'
+                                }
+                            }
                         }
                     },
                     {
@@ -379,6 +455,19 @@ declare global {
                             element: 'NULL'
                             relationship: 'NULL'
                             parent: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '3789b2213eaa41a48d79952e798bb849'
+                        key: {
+                            sys_security_acl: '01797be18cbe429fba089f56f2b267ba'
+                            sys_user_role: {
+                                id: '10985e8637d94e80a45ccce04a996b64'
+                                key: {
+                                    name: 'x_679488_rideops.ride_inspector'
+                                }
+                            }
                         }
                     },
                     {
@@ -1110,6 +1199,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: 'c4ea4dc7e93a425caa0ea9961063192f'
+                        key: {
+                            sys_security_acl: 'e1b803776f674972913cdd21cc45745e'
+                            sys_user_role: {
+                                id: '529b881e4bac4e92873182dd4865063f'
+                                key: {
+                                    name: 'x_679488_rideops.guest_services'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'c53040dac5d24e6d915132c31a366b8a'
                         key: {
@@ -1155,6 +1257,19 @@ declare global {
                             }
                             element: 'status'
                             position: '9'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'd022704b63cf4054b5328a3597100aa9'
+                        key: {
+                            sys_security_acl: 'fb2bbee44a4a45759fe96035ddd31285'
+                            sys_user_role: {
+                                id: '730642fb68044cca92d9cc84501f2352'
+                                key: {
+                                    name: 'x_679488_rideops.ride_ops_manager'
+                                }
+                            }
                         }
                     },
                     {
@@ -1382,6 +1497,19 @@ declare global {
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'thrill_level'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'e71a56b95c29415c84dee0b0bc73d57c'
+                        key: {
+                            sys_security_acl: 'e1b803776f674972913cdd21cc45745e'
+                            sys_user_role: {
+                                id: '10985e8637d94e80a45ccce04a996b64'
+                                key: {
+                                    name: 'x_679488_rideops.ride_inspector'
+                                }
+                            }
                         }
                     },
                     {
