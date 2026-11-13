@@ -475,6 +475,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_page'
+                        id: '2ae581121b324bcb9b95fd155259eb87'
+                        key: {
+                            endpoint: 'x_679488_rideops_shift_briefing.do'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '2b4c158c69d243ba87de837ad5226e7e'
                         key: {
@@ -1404,6 +1411,13 @@ declare global {
                             name: 'x_679488_rideops_ride'
                             element: 'wait_time'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_page'
+                        id: 'c036801c2a544342a873cd1dd219d5f7'
+                        key: {
+                            endpoint: 'x_679488_rideops_park_status.do'
                         }
                     },
                     {
