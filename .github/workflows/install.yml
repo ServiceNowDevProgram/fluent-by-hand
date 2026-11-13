@@ -1,0 +1,28 @@
+# After a merge to main: build Ride Ops with frozen keys, install it to the dev instance, then run an ATF test.
+name: Install Ride Ops
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    environment: dev
+    env:
+      SN_SDK_NODE_ENV: SN_SDK_CI_INSTALL
+      SN_SDK_AUTH_TYPE: oauth
+      SN_SDK_INSTANCE_URL: ${{ vars.SN_URL }}
+      SN_SDK_OAUTH_CLIENT_ID: ${{ secrets.SN_CLIENT_ID }}
+      SN_SDK_OAUTH_CLIENT_SECRET: ${{ secrets.SN_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npx now-sdk build --frozenKeys
+      - run: npx now-sdk install
+      - run: >
+          npx now-sdk cicd test run
+          --test-name "Ride opens after passing inspection"
