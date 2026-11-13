@@ -64,3 +64,24 @@ Test({
         assert: 'record_not_updated',
     })
 })
+
+// Your Turn (9-47): the review comment was "add a test".
+Test({
+    $id: Now.ID['ride_keeps_hourly_capacity'],
+    name: 'Ride keeps hourly capacity',
+}, (atf) => {
+    const ride = atf.server.recordInsert({
+        $id: Now.ID['insert_capacity_ride'],
+        table: 'x_679488_rideops_ride',
+        fieldValues: {
+            name: 'Test Coaster',
+            hourly_capacity: 1200,
+        },
+    })
+    atf.server.recordValidation({
+        $id: Now.ID['capacity_is_saved'],
+        table: 'x_679488_rideops_ride',
+        recordId: ride.record_id,
+        fieldValues: 'hourly_capacity=1200',
+    })
+})

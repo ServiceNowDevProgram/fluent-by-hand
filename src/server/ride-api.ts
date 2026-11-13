@@ -31,6 +31,7 @@ export function getWaitTimes(
         rides.push({
             name: ride.name.toString(),
             wait_time: parseInt(ride.wait_time.toString(), 10) || 0,
+            hourly_capacity: parseInt(ride.hourly_capacity.toString(), 10) || 0,
         })
     }
     response.setBody(rides)

@@ -68,5 +68,10 @@ export const x_679488_rideops_ride = Table({
         wait_time: IntegerColumn({
             label: 'Wait time (min)',
         }),
+        // Your Turn (9-47): the agent's column, after review (mandatory removed,
+        // since the seeded rides have no value for it).
+        hourly_capacity: IntegerColumn({
+            label: 'Riders per hour',
+        }),
     },
 })

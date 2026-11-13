@@ -105908,6 +105908,7 @@ interface x_679488_rideops_ride {
     thrill_level: Any;
     sys_created_by: String;
     status: Any;
+    hourly_capacity: Number;
 }
 
 interface sc_category_group_no_mtom extends sys_metadata {

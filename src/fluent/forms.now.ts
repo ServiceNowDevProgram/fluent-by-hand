@@ -68,6 +68,8 @@ Form({
                 { field: 'status', type: 'table_field' },
                 // Your Turn (6-30)
                 { field: 'wait_time', type: 'table_field' },
+                // Your Turn (9-47)
+                { field: 'hourly_capacity', type: 'table_field' },
             ],
         }],
     }],

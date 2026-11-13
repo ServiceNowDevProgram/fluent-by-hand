@@ -22,6 +22,10 @@ declare global {
                         table: 'sys_module'
                         id: '0e88cc71cc0d464aaf3a9dd800e079a9'
                     }
+                    capacity_is_saved: {
+                        table: 'sys_atf_step'
+                        id: 'e0fe1797e54e449ab8e9bdfb49ec788f'
+                    }
                     close_ride: {
                         table: 'sys_hub_action_instance_v2'
                         id: '0560b367f4344999b1df845d4a89509d'
@@ -85,6 +89,10 @@ declare global {
                     has_ride_lead: {
                         table: 'sys_hub_flow_logic_instance_v2'
                         id: 'a4684290fb7d447d95cdd5b02a791471'
+                    }
+                    insert_capacity_ride: {
+                        table: 'sys_atf_step'
+                        id: '4304cf1bca25483cafdb4afafaf0a509'
                     }
                     insert_failed_inspection: {
                         table: 'sys_atf_step'
@@ -313,6 +321,10 @@ declare global {
                     ride_is_open: {
                         table: 'sys_atf_step'
                         id: '2320e0f32eb849d7adccae877f759c8a'
+                    }
+                    ride_keeps_hourly_capacity: {
+                        table: 'sys_atf_test'
+                        id: '9830caf5c5b4428d9647716f8e0ad93e'
                     }
                     ride_kiddie_coaster: {
                         table: 'x_679488_rideops_ride'
@@ -547,6 +559,22 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_variable_value'
+                        id: '0f8d9910740b479dbece4ad4f7e158d6'
+                        key: {
+                            document_key: 'e0fe1797e54e449ab8e9bdfb49ec788f'
+                            variable: '67400008676003007ba405225685efa4'
+                        }
+                    },
+                    {
+                        table: 'sys_variable_value'
+                        id: '0fd99d5b48844503a0540eff57b81640'
+                        key: {
+                            document_key: '4304cf1bca25483cafdb4afafaf0a509'
+                            variable: 'dd54cf535320220002c6435723dc34fd'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '104952b0363b479c9b972941e3b0d7ed'
                         key: {
@@ -587,6 +615,14 @@ declare global {
                         key: {
                             document_key: '2141ba00ee7d48238a64ab22702031d0'
                             variable: 'dd54cf535320220002c6435723dc34fd'
+                        }
+                    },
+                    {
+                        table: 'sys_variable_value'
+                        id: '149c1fd69511453c907f56bfa6b83e80'
+                        key: {
+                            document_key: 'e0fe1797e54e449ab8e9bdfb49ec788f'
+                            variable: '52ed1e5b5360220002c6435723dc3421'
                         }
                     },
                     {
@@ -1143,6 +1179,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_variable_value'
+                        id: '573a38f0ecf0421cbf64c9ef1d822d5d'
+                        key: {
+                            document_key: 'e0fe1797e54e449ab8e9bdfb49ec788f'
+                            variable: '6aad5a575360220002c6435723dc34b0'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '57420d2c068d4d7181692fb7dcceb726'
                         key: {
@@ -1156,6 +1200,14 @@ declare global {
                         key: {
                             document_key: '1850b15f384a4fe79b00af06a309cf68'
                             variable: '501c8f535320220002c6435723dc34da'
+                        }
+                    },
+                    {
+                        table: 'sys_variable_value'
+                        id: '58fc6332cc8e4fa18074f41221364b4f'
+                        key: {
+                            document_key: '4304cf1bca25483cafdb4afafaf0a509'
+                            variable: '9024a37f671003007ba405225685efe5'
                         }
                     },
                     {
@@ -1440,6 +1492,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '80486dbe108441758dfe60df5dd85f15'
+                        key: {
+                            name: 'x_679488_rideops_ride'
+                            element: 'hourly_capacity'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_ui_policy_action'
                         id: '815fd5a36295428bb14278729e7cd5c1'
                         key: {
@@ -1656,6 +1717,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'a108e05761404fe689ba4409e54495b1'
+                        key: {
+                            sys_ui_section: {
+                                id: 'e7e7a1d7566b4cf1a2252b57c1f0cc26'
+                                key: {
+                                    name: 'x_679488_rideops_ride'
+                                    caption: 'Ride'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'hourly_capacity'
+                            position: '11'
+                        }
+                    },
+                    {
                         table: 'sys_variable_value'
                         id: 'a2cf46f41f684fc9963731c32d317ddf'
                         key: {
@@ -1809,11 +1892,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_variable_value'
+                        id: 'b2f4b43a47c24b368de32cf24f6c8e79'
+                        key: {
+                            document_key: '4304cf1bca25483cafdb4afafaf0a509'
+                            variable: '90144b535320220002c6435723dc3488'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'b374db9ac433480d817b08ab2bc7c941'
                         key: {
                             name: 'x_679488_rideops_ride_inspection'
                             element: 'severity'
+                        }
+                    },
+                    {
+                        table: 'sys_element_mapping'
+                        id: 'b38de1509b784cf28d6b1a79568cf47a'
+                        key: {
+                            id: 'e0fe1797e54e449ab8e9bdfb49ec788f'
+                            table: 'var__m_atf_input_variable_1f39a288df60220062fe6c7a4df2639d'
+                            field: 'record_id'
                         }
                     },
                     {
@@ -1906,6 +2006,14 @@ declare global {
                             }
                             element: 'state'
                             position: '4'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'b84121e8cf994430a8b67275c260108d'
+                        key: {
+                            name: 'x_679488_rideops_ride'
+                            element: 'hourly_capacity'
                         }
                     },
                     {
@@ -2176,6 +2284,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_variable_value'
+                        id: 'd3389998f7db4350b69537f71094f532'
+                        key: {
+                            document_key: 'e0fe1797e54e449ab8e9bdfb49ec788f'
+                            variable: 'ff6e125353a0220002c6435723dc3442'
+                        }
+                    },
+                    {
                         table: 'sys_ux_lib_asset'
                         id: 'd37aa3d1d1d440db8492a23cc155a5dc'
                         key: {
@@ -2250,6 +2366,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_variable_value'
+                        id: 'db3408a0b1934fda86950cf0a0b43dfd'
+                        key: {
+                            document_key: 'e0fe1797e54e449ab8e9bdfb49ec788f'
+                            variable: 'cbddfa135320220002c6435723dc3415'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'db6fedd6f59a4763891ddd9078bea670'
                         key: {
@@ -2319,6 +2443,14 @@ declare global {
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'thrill_level'
+                        }
+                    },
+                    {
+                        table: 'sys_variable_value'
+                        id: 'dec9330fc9954a858c5cd9b409d778eb'
+                        key: {
+                            document_key: '4304cf1bca25483cafdb4afafaf0a509'
+                            variable: 'e6e3c7535320220002c6435723dc3496'
                         }
                     },
                     {
