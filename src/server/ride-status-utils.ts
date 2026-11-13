@@ -25,8 +25,12 @@ export function canOpen(ride: Ride): boolean {
     if (!latest || latest.result.toString() !== 'pass') {
         return false
     }
+    const maxAge = parseInt(
+        gs.getProperty('x_679488_rideops.inspection.max_age_hours', '24'),
+        10
+    )
     const inspectedOn = new GlideDateTime(latest.sys_created_on.toString())
-    return hoursSince(inspectedOn) < 24
+    return hoursSince(inspectedOn) < maxAge
 }
 
 // Your Turn: the next inspection is due one day after the latest one.
@@ -45,9 +49,18 @@ export function nextInspectionDue(ride: Ride): GlideDateTime | null {
 export function blockOpenAfterFailedInspection(current: Ride) {
     const name = current.getDisplayValue('name')
     if (!canOpen(current)) {
-        gs.addErrorMessage(`${name} can't open: no passing inspection in the last 24 hours.`)
+        gs.addErrorMessage(`${name} can't open: no recent passing inspection.`)
         current.setAbortAction(true)
         return
     }
     gs.info(`${name} opened. Next inspection due ${nextInspectionDue(current)}`)
+}
+
+// Your Turn: true when a wait time reaches the alert threshold property.
+export function isLongWait(minutes: number): boolean {
+    const alertMinutes = parseInt(
+        gs.getProperty('x_679488_rideops.wait_time.alert_minutes', '60'),
+        10
+    )
+    return minutes >= alertMinutes
 }

@@ -29,6 +29,14 @@ declare global {
                         table: 'sys_module'
                         id: 'bd2dc33c0c6f42989ff44457cee55f82'
                     }
+                    execute_glide_properties: {
+                        table: 'sys_scope_privilege'
+                        id: '9c5d603b47738350e52659db416d4380'
+                    }
+                    inspection_max_age: {
+                        table: 'sys_properties'
+                        id: '115efb58130e4dd4ba0ab92d3f6108d3'
+                    }
                     inspection_read: {
                         table: 'sys_security_acl'
                         id: '01797be18cbe429fba089f56f2b267ba'
@@ -130,6 +138,10 @@ declare global {
                     'src_server_ride-status-utils_ts': {
                         table: 'sys_module'
                         id: '2d1017a11f6646fe96d822cd2c46d344'
+                    }
+                    wait_time_alert_minutes: {
+                        table: 'sys_properties'
+                        id: 'b444e581926148fa86507265a5ce6ef8'
                     }
                 }
                 composite: [

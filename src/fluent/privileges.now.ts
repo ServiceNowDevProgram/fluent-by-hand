@@ -9,3 +9,13 @@ CrossScopePrivilege({
     operation: 'read',
     status: 'allowed',
 })
+
+// gs.getProperty is a global Glide API; enforcing mode needs it declared.
+CrossScopePrivilege({
+    $id: Now.ID['execute_glide_properties'],
+    targetType: 'scriptable',
+    targetName: 'Glide API: properties',
+    targetScope: 'global',
+    operation: 'execute',
+    status: 'allowed',
+})
