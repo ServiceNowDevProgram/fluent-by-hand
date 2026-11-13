@@ -1,0 +1,22 @@
+.ride-board {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.ride-board table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ride-board th,
+.ride-board td {
+    text-align: left;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+.ride-board .error {
+    color: #c0392b;
+}

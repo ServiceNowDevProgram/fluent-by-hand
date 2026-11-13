@@ -655,6 +655,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ux_lib_asset'
+                        id: '3e7d27b338574acf94729c13bcc59929'
+                        key: {
+                            name: 'x_679488_rideops/main'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '4051237a306b4b1fb7a1dc784ce1d426'
                         key: {
@@ -705,6 +712,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sn_glider_source_artifact_m2m'
+                        id: '4dc0cecf26c747a99683fc7eec891cee'
+                        key: {
+                            application_file: '3e7d27b338574acf94729c13bcc59929'
+                            source_artifact: 'a7d6a9dfc8724b6fbf5b78d28ccee8ae'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: '50df7de3e99147deb9f5a39186dc3442'
                         key: {
@@ -747,6 +762,14 @@ declare global {
                         key: {
                             name: 'x_679488_rideops_ride'
                             element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sn_glider_source_artifact_m2m'
+                        id: '5b058cc42346499998196d1ac74eaa99'
+                        key: {
+                            application_file: 'b1e1a5e99e1f4eabad110e8e7deb133e'
+                            source_artifact: 'a7d6a9dfc8724b6fbf5b78d28ccee8ae'
                         }
                     },
                     {
@@ -1195,6 +1218,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'sn_glider_source_artifact'
+                        id: 'a7d6a9dfc8724b6fbf5b78d28ccee8ae'
+                        key: {
+                            name: 'x_679488_rideops_ride_board.do - BYOUI Files'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: 'aa821207a5184e24b9a20a22a39460c2'
                         key: {
@@ -1240,6 +1270,13 @@ declare global {
                             name: 'x_679488_rideops_ride_inspection'
                             element: 'failure_reason'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_page'
+                        id: 'b1e1a5e99e1f4eabad110e8e7deb133e'
+                        key: {
+                            endpoint: 'x_679488_rideops_ride_board.do'
                         }
                     },
                     {
@@ -1556,6 +1593,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ux_lib_asset'
+                        id: 'd37aa3d1d1d440db8492a23cc155a5dc'
+                        key: {
+                            name: 'x_679488_rideops/main.js.map'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: 'd70d35e207994558aa25af2bf0f82e19'
                         key: {
@@ -1849,6 +1893,14 @@ declare global {
                         id: 'f53fb065d4fb4b4f88ead49634eb2d73'
                         key: {
                             name: 'x_679488_rideops_ride'
+                        }
+                    },
+                    {
+                        table: 'sn_glider_source_artifact_m2m'
+                        id: 'f7421dcd562a4462b54b41ddcdcced09'
+                        key: {
+                            application_file: 'd37aa3d1d1d440db8492a23cc155a5dc'
+                            source_artifact: 'a7d6a9dfc8724b6fbf5b78d28ccee8ae'
                         }
                     },
                     {

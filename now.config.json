@@ -4,5 +4,7 @@
     "name": "Ride Ops",
     "accessControls": {
         "runtimeAccessTracking": "enforcing"
-    }
+    },
+    "tsconfigPath": "./src/server/tsconfig.json",
+    "packageSourceCodeOnInstance": true
 }
