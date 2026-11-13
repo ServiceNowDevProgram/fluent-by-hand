@@ -1,4 +1,6 @@
 import { BusinessRule } from '@servicenow/sdk/core'
+import { setInspectionTitle } from '../server/inspections'
+import { blockOpenAfterFailedInspection } from '../server/ride-status-utils'
 
 BusinessRule({
     $id: Now.ID['block_negative_height'],
@@ -18,7 +20,7 @@ BusinessRule({
     table: 'x_679488_rideops_ride_inspection',
     when: 'before',
     action: ['insert'],
-    script: Now.include('./inspection-title.server.js'),
+    script: setInspectionTitle,
 })
 
 // Your Turn: a ride can't open if today's inspection failed.
@@ -29,5 +31,5 @@ BusinessRule({
     when: 'before',
     action: ['update'],
     filterCondition: 'statusCHANGESTOopen',
-    script: Now.include('./block-open.server.js'),
+    script: blockOpenAfterFailedInspection,
 })

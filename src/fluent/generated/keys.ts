@@ -105,6 +105,14 @@ declare global {
                         table: 'sys_security_acl'
                         id: 'dd4bd3e17e4743d9ac026e8fc22fd6ef'
                     }
+                    src_server_inspections_js: {
+                        table: 'sys_module'
+                        id: 'b8fe550aefc64c289596125777c65c5a'
+                    }
+                    'src_server_ride-status-utils_js': {
+                        table: 'sys_module'
+                        id: 'b6408e5afc334595a5947a5b494c27c1'
+                    }
                 }
                 composite: [
                     {
